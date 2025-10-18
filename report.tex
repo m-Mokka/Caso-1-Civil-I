@@ -1,0 +1,30 @@
+\documentclass[a4paper, 12pt, oneside, openright, spanish]{memoir}
+
+\usepackage{mypreamble}
+
+% SVN info for this file
+\svnidlong
+{$HeadURL$}
+{$LastChangedDate$}
+{$LastChangedRevision$}
+{$LastChangedBy$}
+
+
+\begin{document}
+
+\frontmatter
+\include{titlepage}
+
+\newgeometry{
+left=25mm,right=25mm,
+top=20mm,bottom=30mm}
+
+\mainmatter
+\include{chap1}
+
+\backmatter
+\include{bibliography}
+
+
+
+\end{document}

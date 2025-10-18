@@ -1,0 +1,107 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{adultocentrismo}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=0a953107e2479fdc08bf8b0f979acaed}{%
+           family={Duarte},
+           familyi={D\bibinitperiod},
+           given={Casal},
+           giveni={C\bibinitperiod},
+           suffix={Claudio},
+           suffixi={C\bibinitperiod}}}%
+        {{hash=e5fb76d693230c47a604e696d9df1f05}{%
+           family={Joaquim},
+           familyi={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{fullhash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{fullhashraw}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{bibnamehash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{authorbibnamehash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{authornamehash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{authorfullhash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{authorfullhashraw}{16582c812d46c3b051f72f6c3a5c67d1}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{El Adultocentrismo Como Paradigma y Sistema de Dominio. {{Análisis}} de La Reproducción de Imaginarios En La Investigación Social Chilena Sobre Lo Juvenil}
+      \field{urlday}{18}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2015}
+      \field{urldateera}{ce}
+      \field{pages}{218\bibrangedash 220}
+      \range{pages}{3}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\TKXKTBL7\Duarte Quapper and Casal Bataller - 2015 - El adultocentrismo como paradigma y sistema de dominio. Análisis de la reproducción de imaginarios e.pdf
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{adultocentrismo}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=0a953107e2479fdc08bf8b0f979acaed}{%
+           family={Duarte},
+           familyi={D\bibinitperiod},
+           given={Casal},
+           giveni={C\bibinitperiod},
+           suffix={Claudio},
+           suffixi={C\bibinitperiod}}}%
+        {{hash=e5fb76d693230c47a604e696d9df1f05}{%
+           family={Joaquim},
+           familyi={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{fullhash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{fullhashraw}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{bibnamehash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{authorbibnamehash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{authornamehash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{authorfullhash}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{authorfullhashraw}{16582c812d46c3b051f72f6c3a5c67d1}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{El Adultocentrismo Como Paradigma y Sistema de Dominio. {{Análisis}} de La Reproducción de Imaginarios En La Investigación Social Chilena Sobre Lo Juvenil}
+      \field{urlday}{18}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2015}
+      \field{urldateera}{ce}
+      \field{pages}{218\bibrangedash 220}
+      \range{pages}{3}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\TKXKTBL7\Duarte Quapper and Casal Bataller - 2015 - El adultocentrismo como paradigma y sistema de dominio. Análisis de la reproducción de imaginarios e.pdf
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
