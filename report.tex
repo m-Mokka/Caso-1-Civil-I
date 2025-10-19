@@ -1,4 +1,4 @@
-\documentclass[a4paper, 12pt, oneside, openright, spanish]{memoir}
+\documentclass[letterpaper, 12pt, oneside, spanish]{memoir}
 
 \usepackage{mypreamble}
 
@@ -9,6 +9,12 @@
 {$LastChangedRevision$}
 {$LastChangedBy$}
 
+\includeonly{%
+  titlepage,
+  chap1,
+  bibliography,
+}
+
 
 \begin{document}
 
@@ -16,8 +22,8 @@
 \include{titlepage}
 
 \newgeometry{
-left=25mm,right=25mm,
-top=20mm,bottom=30mm}
+  left=25mm,right=25mm,
+  top=30mm,bottom=30mm}
 
 \mainmatter
 \include{chap1}

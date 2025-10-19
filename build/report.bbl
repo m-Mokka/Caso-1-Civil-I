@@ -18,33 +18,277 @@
 
 
 \refsection{0}
-  \datalist[entry]{apa/apasortcite//global/global/global}
-    \entry{adultocentrismo}{article}{}{}
-      \name{author}{2}{}{%
-        {{hash=0a953107e2479fdc08bf8b0f979acaed}{%
-           family={Duarte},
-           familyi={D\bibinitperiod},
-           given={Casal},
-           giveni={C\bibinitperiod},
-           suffix={Claudio},
-           suffixi={C\bibinitperiod}}}%
-        {{hash=e5fb76d693230c47a604e696d9df1f05}{%
-           family={Joaquim},
-           familyi={J\bibinitperiod}}}%
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{1697CC}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Código {{Civil Español}}, {{Gaceta}} de {{Madrid}}, 25 de Julio de 1889, Art. 162.}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\KRXEG4DD\act.html
+      \endverb
+    \endentry
+    \entry{1902CC}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Código {{Civil Español}}, {{Gaceta}} de {{Madrid}}, 25 de Julio de 1889, Art. 1902}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\UEHC2AXK\act.html
+      \endverb
+    \endentry
+    \entry{162CC}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Código {{Civil Español}}, {{Gaceta}} de {{Madrid}}, 25 de Julio de 1889, Art. 1902.}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+    \endentry
+    \entry{1903CC}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Código {{Civil Español}}, {{Gaceta}} de {{Madrid}}, 25 de Julio de 1889, Art. 1903}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\UEHC2AXK\act.html
+      \endverb
+    \endentry
+    \entry{1968CC}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Código {{Civil Español}}, {{Gaceta}} de {{Madrid}}, 25 de Julio de 1889, Art. 1968}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\UEHC2AXK\act.html
+      \endverb
+    \endentry
+    \entry{1978CC}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Código {{Civil Español}}, {{Gaceta}} de {{Madrid}}, 25 de Julio de 1889, Art. 1968}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\UEHC2AXK\act.html
+      \endverb
+    \endentry
+    \entry{249CC}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Código {{Civil Español}}, {{Gaceta}} de {{Madrid}}, 25 de Julio de 1889, Art. 249}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\34ZSVRPN\act.html
+      \endverb
+    \endentry
+    \entry{250CC}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Código {{Civil Español}}, {{Gaceta}} de {{Madrid}}, 25 de Julio de 1889, Art. 250.}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\Y6GU8AFM\act.html
+      \endverb
+    \endentry
+    \entry{267CC}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Código {{Civil Español}}, {{Gaceta}} de {{Madrid}}, 25 de Julio de 1889, Art. 267.}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+    \endentry
+    \entry{5CC}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Código {{Civil Español}}, {{Gaceta}} de {{Madrid}}, 25 de Julio de 1889, Art. 5}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\UEHC2AXK\act.html
+      \endverb
+    \endentry
+    \entry{capacidaddeobrar}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=27b9113515731790e2f0fa26ec6bc8eb}{%
+           family={{conceptosjuridicos.com}},
+           familyi={c\bibinitperiod}}}%
       }
-      \strng{namehash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{fullhash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{fullhashraw}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{bibnamehash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{authorbibnamehash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{authornamehash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{authorfullhash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{authorfullhashraw}{16582c812d46c3b051f72f6c3a5c67d1}
+      \strng{namehash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{fullhash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{fullhashraw}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{bibnamehash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{authorbibnamehash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{authornamehash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{authorfullhash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{authorfullhashraw}{27b9113515731790e2f0fa26ec6bc8eb}
+      \field{extraname}{1}
+      \field{sortinit}{c}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Te explicamos todo lo que necesitas saber sobre en qué consiste la capacidad de obrar de una persona: concepto, regulación, tipos, y más.}
+      \field{journaltitle}{Conceptos Jurídicos}
+      \field{langid}{spanish}
+      \field{month}{3}
+      \field{title}{{Capacidad de Obrar en el Código Civil español {$\rhd$} Actualizado 2025}}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2020}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\8K8UFE5X\capacidad-de-obrar.html
+      \endverb
+    \endentry
+    \entry{interes_superior_menor_definicion}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=27b9113515731790e2f0fa26ec6bc8eb}{%
+           family={{conceptosjuridicos.com}},
+           familyi={c\bibinitperiod}}}%
+      }
+      \strng{namehash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{fullhash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{fullhashraw}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{bibnamehash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{authorbibnamehash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{authornamehash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{authorfullhash}{27b9113515731790e2f0fa26ec6bc8eb}
+      \strng{authorfullhashraw}{27b9113515731790e2f0fa26ec6bc8eb}
+      \field{extraname}{2}
+      \field{sortinit}{c}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Te explicamos todo lo que necesitas saber sobre Interés superior del menor: en qué consiste, garantías procesales, normas, regulación y más.}
+      \field{journaltitle}{Conceptos Jurídicos}
+      \field{langid}{spanish}
+      \field{month}{9}
+      \field{shorttitle}{{Interés superior del menor en España}}
+      \field{title}{{Interés superior del menor en España: garantías y regulación}}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\GJIJRGLD\interes-superior-del-menor.html
+      \endverb
+    \endentry
+    \entry{15CE}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229\#a15}
+      \field{title}{Constitución {{Española}}, de 1789, Art. 15.}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\6VAGIZ28\act.html
+      \endverb
+    \endentry
+    \entry{18CE}{misc}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Constitución {{Española}}, de 1789, Art. 18.}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\UP4DST8W\act.html
+      \endverb
+    \endentry
+    \entry{initimidad_personal_definicion}{misc}{}{}
       \field{sortinit}{D}
       \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Derecho a la intimidad personal y familiar}
+      \field{howpublished}{https://vlex.es/vid/derecho-intimidad-personal-familiar-899696556}
+      \field{journaltitle}{vLex}
+      \field{langid}{spanish}
+      \field{title}{{Derecho a la intimidad personal y familiar}}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\7SRHLAU7\derecho-intimidad-personal-familiar-899696556.html
+      \endverb
+    \endentry
+    \entry{adultocentrismo}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=fe30834977a4d4437dcf1a46fe39c631}{%
+           family={Duarte},
+           familyi={D\bibinitperiod},
+           given={Claudio},
+           giveni={C\bibinitperiod}}}%
+        {{hash=edceffd284d1404902013a4f5880a63f}{%
+           family={Casal},
+           familyi={C\bibinitperiod},
+           given={Joaquim},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{200ca5453f4d2eefd9095467c000abb2}
+      \strng{fullhash}{200ca5453f4d2eefd9095467c000abb2}
+      \strng{fullhashraw}{200ca5453f4d2eefd9095467c000abb2}
+      \strng{bibnamehash}{200ca5453f4d2eefd9095467c000abb2}
+      \strng{authorbibnamehash}{200ca5453f4d2eefd9095467c000abb2}
+      \strng{authornamehash}{200ca5453f4d2eefd9095467c000abb2}
+      \strng{authorfullhash}{200ca5453f4d2eefd9095467c000abb2}
+      \strng{authorfullhashraw}{200ca5453f4d2eefd9095467c000abb2}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{El Adultocentrismo Como Paradigma y Sistema de Dominio. {{Análisis}} de La Reproducción de Imaginarios En La Investigación Social Chilena Sobre Lo Juvenil}
@@ -59,46 +303,122 @@
       \verb C:\Users\Iker\Zotero\storage\TKXKTBL7\Duarte Quapper and Casal Bataller - 2015 - El adultocentrismo como paradigma y sistema de dominio. Análisis de la reproducción de imaginarios e.pdf
       \endverb
     \endentry
-  \enddatalist
-  \datalist[entry]{apa/global//global/global/global}
-    \entry{adultocentrismo}{article}{}{}
-      \name{author}{2}{}{%
-        {{hash=0a953107e2479fdc08bf8b0f979acaed}{%
-           family={Duarte},
-           familyi={D\bibinitperiod},
-           given={Casal},
-           giveni={C\bibinitperiod},
-           suffix={Claudio},
-           suffixi={C\bibinitperiod}}}%
-        {{hash=e5fb76d693230c47a604e696d9df1f05}{%
-           family={Joaquim},
+    \entry{LO8/2015}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=ffcaa79a49ffccd02ea8bab3b4f0e047}{%
+           family={{Jefatura del Estado}},
            familyi={J\bibinitperiod}}}%
       }
-      \strng{namehash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{fullhash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{fullhashraw}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{bibnamehash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{authorbibnamehash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{authornamehash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{authorfullhash}{16582c812d46c3b051f72f6c3a5c67d1}
-      \strng{authorfullhashraw}{16582c812d46c3b051f72f6c3a5c67d1}
-      \field{sortinit}{D}
-      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
+      \strng{namehash}{ffcaa79a49ffccd02ea8bab3b4f0e047}
+      \strng{fullhash}{ffcaa79a49ffccd02ea8bab3b4f0e047}
+      \strng{fullhashraw}{ffcaa79a49ffccd02ea8bab3b4f0e047}
+      \strng{bibnamehash}{ffcaa79a49ffccd02ea8bab3b4f0e047}
+      \strng{authorbibnamehash}{ffcaa79a49ffccd02ea8bab3b4f0e047}
+      \strng{authornamehash}{ffcaa79a49ffccd02ea8bab3b4f0e047}
+      \strng{authorfullhash}{ffcaa79a49ffccd02ea8bab3b4f0e047}
+      \strng{authorfullhashraw}{ffcaa79a49ffccd02ea8bab3b4f0e047}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{El Adultocentrismo Como Paradigma y Sistema de Dominio. {{Análisis}} de La Reproducción de Imaginarios En La Investigación Social Chilena Sobre Lo Juvenil}
-      \field{urlday}{18}
+      \field{chapter}{1}
+      \field{number}{Ley Orgánica 8/2015}
+      \field{title}{Ley {{Orgánica}} 8/2015, de 22 de Julio, de Modificación Del Sistema de Protección a La Infancia y a La Adolescencia}
+      \field{urlday}{19}
       \field{urlmonth}{10}
       \field{urlyear}{2025}
-      \field{year}{2015}
       \field{urldateera}{ce}
-      \field{pages}{218\bibrangedash 220}
-      \range{pages}{3}
+      \true{nocite}
+      \field{pages}{61871\bibrangedash 61889}
+      \range{pages}{19}
       \verb{file}
-      \verb C:\Users\Iker\Zotero\storage\TKXKTBL7\Duarte Quapper and Casal Bataller - 2015 - El adultocentrismo como paradigma y sistema de dominio. Análisis de la reproducción de imaginarios e.pdf
+      \verb C:\Users\Iker\Zotero\storage\5E7BQAWU\8.html
+      \endverb
+    \endentry
+    \entry{LO1/1982}{misc}{}{}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labeltitlesource}{title}
+      \field{title}{Ley {{Orgánica}} 1/1982, de 5 de Mayo, de Protección Civil Del Derecho al Honor, a La Intimidad Personal y Familiar y a La Propia Imagen.}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\UC7734LX\act.html
+      \endverb
+    \endentry
+    \entry{definicion_adultocentrismo}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=748de9002afc5aac3f9617962c9db0bf}{%
+           family={Morales},
+           familyi={M\bibinitperiod},
+           given={Santiago},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{748de9002afc5aac3f9617962c9db0bf}
+      \strng{fullhash}{748de9002afc5aac3f9617962c9db0bf}
+      \strng{fullhashraw}{748de9002afc5aac3f9617962c9db0bf}
+      \strng{bibnamehash}{748de9002afc5aac3f9617962c9db0bf}
+      \strng{authorbibnamehash}{748de9002afc5aac3f9617962c9db0bf}
+      \strng{authornamehash}{748de9002afc5aac3f9617962c9db0bf}
+      \strng{authorfullhash}{748de9002afc5aac3f9617962c9db0bf}
+      \strng{authorfullhashraw}{748de9002afc5aac3f9617962c9db0bf}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{journaltitle}{The Journal of Education and Culture}
+      \field{shorttitle}{Adultocentrismo, Adultismo y Violencias Contra Niños y Niñas}
+      \field{title}{Adultocentrismo, Adultismo y Violencias Contra Niños y Niñas: {{Una}} Mirada Critica Sobre Las Relaciones de Poder Entre Clases de Edad}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{151}
+      \range{pages}{1}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\D5NWJKQS\Morales - 2024 - Adultocentrismo, adultismo y violencias contra niños y niñas Una mirada critica sobre las relacione.pdf
+      \endverb
+    \endentry
+    \entry{Leccion4}{misc}{}{}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeltitlesource}{title}
+      \field{title}{{Presentación Lección 4, Derecho Civil I}}
+    \endentry
+    \entry{representante_legal_definicion}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=7d19412a3c79b3d2f800164479ed5cb8}{%
+           family={RAE},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{7d19412a3c79b3d2f800164479ed5cb8}
+      \strng{fullhash}{7d19412a3c79b3d2f800164479ed5cb8}
+      \strng{fullhashraw}{7d19412a3c79b3d2f800164479ed5cb8}
+      \strng{bibnamehash}{7d19412a3c79b3d2f800164479ed5cb8}
+      \strng{authorbibnamehash}{7d19412a3c79b3d2f800164479ed5cb8}
+      \strng{authornamehash}{7d19412a3c79b3d2f800164479ed5cb8}
+      \strng{authorfullhash}{7d19412a3c79b3d2f800164479ed5cb8}
+      \strng{authorfullhashraw}{7d19412a3c79b3d2f800164479ed5cb8}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{1. Civ., Merc. Persona a la que, por disposición legal, corresponde actuar en nombre de otra persona física o jurídica.}
+      \field{howpublished}{https://dpej.rae.es/lema/representante-legal}
+      \field{journaltitle}{Diccionario panhispánico del español jurídico - Real Academia Española}
+      \field{langid}{spanish}
+      \field{title}{{Definición de representante legal - Diccionario panhispánico del español jurídico - RAE}}
+      \field{urlday}{19}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb C:\Users\Iker\Zotero\storage\E96CN4T2\representante-legal.html
       \endverb
     \endentry
   \enddatalist

@@ -13,11 +13,12 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %    PACKAGES TO LOAD
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \RequirePackage[T1]{fontenc}
+\RequirePackage[style=numeric-comp,sortcites=true]{biblatex}
 \RequirePackage{babel}
 \RequirePackage{csquotes}
-\RequirePackage[backend=biber,bibstyle=apa,citestyle=authoryear,doi=false, isbn=false, url=false,uniquename=false,maxcitenames=2]{biblatex}
-\renewcommand*{\nameyeardelim}{\addcomma\space}
+\RequirePackage[oldstylenums]{kpfonts}
 \RequirePackage{microtype}
 \RequirePackage{textcase}
 \RequirePackage[inline]{enumitem}
@@ -42,44 +43,15 @@
 \RequirePackage{ragged2e}
 \RequirePackage{nicefrac}
 \RequirePackage{listings}
-\RequirePackage[rgb,dvipsnames]{xcolor}
-
-\usepackage{newtxtext}
-
-\usepackage{bookmark}
-
+\RequirePackage[rgb,hyperref]{xcolor}
 % Load hyperref package last
 \RequirePackage{hyperref}
+\RequirePackage{geometry}
+\RequirePackage{newtxtext}
 \setlength{\parskip}{12pt}
-
-\usepackage{xurl}
-
-
-\makeatletter
-
-\newrobustcmd*{\parentexttrack}[1]{%
-    \begingroup
-    \blx@blxinit
-    \blx@setsfcodes
-    \blx@bibopenparen#1\blx@bibcloseparen
-    \endgroup}
-
-\AtEveryCite{%
-    \let\parentext=\parentexttrack%
-    \let\bibopenparen=\bibopenbracket%
-    \let\bibcloseparen=\bibclosebracket}
-
-
-\renewcommand\hyper@natanchorstart[1]{}
-\renewcommand\hyper@natanchorend{}
-\renewcommand\hyper@natlinkstart[1]{}
-\renewcommand\hyper@natlinkend{}
-\renewcommand\hyper@natlinkbreak[2]{#1}
-\makeatother
-
+\RequirePackage{xurl}
 \renewcommand{\LettrineTextFont}{\normalfont}
 
-%indent size
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %    PACKAGE SETTINGS
@@ -90,7 +62,7 @@
 \defbibheading{bibliography}{\bibsection} % Fix header problem
 
 % Hyperref: settings
-\hypersetup{pdfborder={0 0 0}, colorlinks=true, urlcolor=NavyBlue}
+\hypersetup{pdfborder={0 0 0}, colorlinks=true}
 
 % Memoir
 \abstractnum   % Format heading as chapter
@@ -119,17 +91,17 @@
 \xspaceremoveexception{-}
 \makeatletter
 \renewcommand*\@xspace@hook{%
-    \ifx\@let@token-%
-        \expandafter\@xspace@dash@i
-    \fi
+  \ifx\@let@token-%
+    \expandafter\@xspace@dash@i
+  \fi
 }
 \def\@xspace@dash@i-{\futurelet\@let@token\@xspace@dash@ii}
 \def\@xspace@dash@ii{%
-    \ifx\@let@token-%
-    \else
-        \unskip
-    \fi
-    -%
+  \ifx\@let@token-%
+  \else
+    \unskip
+  \fi
+  -%
 }
 \makeatother
 
@@ -139,148 +111,40 @@
 %    NEW COMMANDS AND ENVIRONMENTS
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-% Commands for producing theorems
-\newtheoremstyle{mystyle}%
-{\baselineskip}% Space above
-{\baselineskip}% Space below
-{}% Body font
-{}% Indent amount
-{\scshape}% Theorem head font
-{ -- }% Punctuation after theorem head
-{0pt}% Space after theorem head
-{}% Theorem head spec (empty means normal)
-\theoremstyle{mystyle}
-\newtheorem{theorem}{Theorem}[chapter]
-\newtheorem{definition}{Definition}[chapter]
 
-% Commands for producing superscripts and subscripts in text
-\newcommand{\superscript}[1]{\ensuremath{^{\textrm{#1}}}}
-\newcommand{\subscript}[1]{\ensuremath{_{\textrm{#1}}}}
 
-% Style-changing commands in text (may also do more stuff)
-\newcommand{\keyword}[1]{%
-    \emph{#1}%
-}
+
 
 % Environment for including notes within the text
 \newenvironment{notes}
 {%
-    \vspace{0.25\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}%
+  \vspace{0.25\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}%
 
-    \footnotesize\itshape%
+  \footnotesize\itshape%
 }
 {%
-    \vspace{0.25\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}%
+  \vspace{0.25\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}%
 }
 
-% Text strings not set in small caps
-\newcommand{\etal}{et~al.\xspace}
-\newcommand{\eg}{e.g.\xspace}
-\newcommand{\ie}{i.e.\xspace}
-\newcommand{\etc}{etc.\xspace}
-\newcommand{\st}{\superscript{st}\xspace}
-\newcommand{\nd}{\superscript{nd}\xspace}
-\newcommand{\rd}{\superscript{rd}\xspace}
-\newcommand{\msc}{M.Sc.\xspace}
-\renewcommand{\th}{\superscript{th}\xspace}
-\newcommand{\phd}{PhD\xspace}
-\newcommand{\geforce}{GeForce\xspace}
-\newcommand{\directCompute}{DirectCompute\xspace}
-\newcommand{\obsidian}{Obsidian\xspace}
-\newcommand{\cudaGlobal}{\dataElement{\_\_global\_\_}\xspace}
-\newcommand{\cudaDevice}{\dataElement{\_\_device\_\_}\xspace}
-\newcommand{\cudaHost}{\dataElement{\_\_host\_\_}\xspace}
-\newcommand{\cudaShared}{\dataElement{\_\_shared\_\_}\xspace}
-\newcommand{\cudaThreadfence}{\dataElement{\_\_threadfence()}\xspace}
-\newcommand{\forsyde}{ForSyDe\xspace}
-
-% Text strings set in small caps (these should not be used in headings or
-% captions which will be used in the ToC)
-\newcommand{\nvidia}{\setInSC{NVIDIA}\xspace}
-\newcommand{\Nvidia}{\setInSCCF{NVIDIA}\xspace}
-\newcommand{\cuda}{\setInSC{CUDA}\xspace}
-\newcommand{\Cuda}{\setInSCCF{CUDA}\xspace}
-\newcommand{\cpu}{\setInSC{CPU}\xspace}
-\newcommand{\cpus}{\setInSC{CPU}s\xspace}
-\newcommand{\gpu}{\setInSC{GPU}\xspace}
-\newcommand{\Gpu}{\setInSCCF{GPU}\xspace}
-\newcommand{\gpus}{\setInSC{GPU}s\xspace}
-\newcommand{\Gpus}{\setInSCCF{GPU}s\xspace}
-\newcommand{\gpgpu}{\setInSC{GPGPU}\xspace}
-\newcommand{\gpgpus}{\setInSC{GPGPU}s\xspace}
-\newcommand{\ieee}{\setInSC{IEEE}\xspace}
-\newcommand{\Ieee}{\setInSCCF{IEEE}\xspace}
-\newcommand{\sigplan}{\setInSC{SIGPLAN}\xspace}
-\newcommand{\Sigplan}{\setInSCCF{SIGPLAN}\xspace}
-\newcommand{\acm}{\setInSC{ACM}\xspace}
-\newcommand{\Acm}{\setInSCCF{ACM}\xspace}
-\newcommand{\vhdl}{\setInSC{VHDL}\xspace}
-\newcommand{\Vhdl}{\setInSCCF{VHDL}\xspace}
-\newcommand{\simd}{\setInSC{SIMD}\xspace}
-\newcommand{\simt}{\setInSC{SIMT}\xspace}
-\newcommand{\dram}{\setInSC{DRAM}\xspace}
-\newcommand{\sm}{\setInSC{SM}\xspace}
-\newcommand{\sms}{\setInSC{SM}s\xspace}
-\newcommand{\spSC}{\setInSC{SP}\xspace} % \sp was already defined
-\newcommand{\sps}{\setInSC{SP}s\xspace}
-\newcommand{\sfu}{\setInSC{SFU}\xspace}
-\newcommand{\sfus}{\setInSC{SFU}s\xspace}
-\newcommand{\pj}{pJ\xspace}
-\newcommand{\kb}{\setInSC{KB}\xspace}
-\newcommand{\mb}{\setInSC{MB}\xspace}
-\newcommand{\gb}{\setInSC{GB}\xspace}
-\newcommand{\mhz}{\setInSC{MHz}\xspace}
-\newcommand{\ghz}{\setInSC{GHz}\xspace}
-\newcommand{\spfp}{\setInSC{SPFP}\xspace}
-\newcommand{\dpfp}{\setInSC{DPFP}\xspace}
-\newcommand{\ilp}{\setInSC{ILP}\xspace}
-\newcommand{\xml}{\setInSC{XML}\xspace}
-\newcommand{\kth}{\setInSC{KTH}\xspace}
-\newcommand{\ict}{\setInSC{ICT}\xspace}
-\newcommand{\es}{\setInSC{ES}\xspace}
-\newcommand{\cSC}{C\xspace} % \c was already defined
-\newcommand{\cpp}{C++\xspace}
-\newcommand{\systemc}{SystemC\xspace}
-\newcommand{\opencl}{Open\setInSC{CL}\xspace}
-\newcommand{\directx}{DirectX\xspace}
-\newcommand{\openmp}{Open\setInSC{MP}\xspace}
-\newcommand{\skepu}{Ske\setInSC{PU}\xspace}
-\newcommand{\starpu}{Star\setInSC{PU}\xspace}
-\newcommand{\graphml}{Graph\setInSC{ML}\xspace}
-\newcommand{\xaarjet}{XaarJet~\setInSC{AB}\xspace}
-\newcommand{\dph}{\setInSC{DPH}\xspace}
-\newcommand{\bfs}{\setInSC{BFS}\xspace}
-\newcommand{\dfs}{\setInSC{DFS}\xspace}
-\newcommand{\fifo}{\setInSC{FIFO}\xspace}
-\newcommand{\ticpp}{Tiny\setInSC{XML}++\xspace}
-\newcommand{\id}{\setInSC{ID}\xspace}
-\newcommand{\ids}{\setInSC{ID}s\xspace}
-\newcommand{\astSC}{\setInSC{AST}\xspace} % \ast was already defined
-\newcommand{\fpu}{\setInSC{FPU}\xspace}
-\newcommand{\fpus}{\setInSC{FPU}s\xspace}
-\newcommand{\ram}{\setInSC{RAM}\xspace}
-\newcommand{\api}{\setInSC{API}\xspace}
-\newcommand{\sdk}{\setInSC{SDK}\xspace}
-\newcommand{\dsl}{\setInSC{DSL}\xspace}
 % Sets a string in small caps, but it is only set in small caps if the
 % current font is roman or italics (where fake small caps are used) - otherwise
 % the string is set in upper case
 \makeatletter
 \DeclareRobustCommand{\setInSC}[1]{%
-    \ifx\f@shape\code@Roman
-        \expandafter\textsc{\MakeTextLowercase{#1}}%
+  \ifx\f@shape\code@Roman
+    \expandafter\textsc{\MakeTextLowercase{#1}}%
+  \else
+    \ifdim\fontdimen\@ne\font>\z@
+      \begingroup
+      \check@mathfonts
+      \fontsize\sf@size\z@\selectfont
+      \let\MakeTextLowercase\@firstofone
+      \expandafter\MakeUppercase{#1}%
+      \endgroup
     \else
-        \ifdim\fontdimen\@ne\font>\z@
-            \begingroup
-            \check@mathfonts
-            \fontsize\sf@size\z@\selectfont
-            \let\MakeTextLowercase\@firstofone
-            \expandafter\MakeUppercase{#1}%
-            \endgroup
-        \else
-            \expandafter\MakeTextUppercase{#1}%
-        \fi
+      \expandafter\MakeTextUppercase{#1}%
     \fi
+  \fi
 }
 \newcommand*{\code@Roman}{n}
 \newcommand*{\code@Italics}{it}
@@ -289,71 +153,30 @@
 % first letter ("Small Caps, Capitalize First"), and set the remainder in small 
 % caps
 \DeclareRobustCommand{\setInSCCF}[1]{%
-    \StrLeft{#1}{1}[\first]%
-    \StrGobbleLeft{#1}{1}[\remainder]%
-    \MakeTextUppercase{\first}\setInSC{\remainder}%
+  \StrLeft{#1}{1}[\first]%
+  \StrGobbleLeft{#1}{1}[\remainder]%
+  \MakeTextUppercase{\first}\setInSC{\remainder}%
 }
 
-% Command for converting a month number into corresponding month name
-\newcommand{\monthName}[1]{%
-    \ifcase #1%
-    \or January%
-    \or February%
-    \or March%
-    \or April%
-    \or May%
-    \or June%
-    \or July%
-    \or August%
-    \or September%
-    \or October%
-    \or November%
-    \or December%
-    \fi%
-}
 
 % Other text strings
 \newcommand{\thesisNumber}{TRITA-ICT-EX-2012:13}
 \newcommand{\appModel}{%
-    \ifnum\currentgrouptype = 6 %
-        \ifnum\lastnodetype = 0 %
-        \else
-            \ifnum\lastnodetype = 7 %
-            \else
-                \relax
-            \fi
-        \fi
-    \fi
-    \ifmmode
-        \mathcal{LSM}%
+  \ifnum\currentgrouptype = 6 %
+    \ifnum\lastnodetype = 0 %
     \else
-        $\mathcal{LSM}$\xspace%
+      \ifnum\lastnodetype = 7 %
+      \else
+        \relax
+      \fi
     \fi
+  \fi
+  \ifmmode
+    \mathcal{LSM}%
+  \else
+    $\mathcal{LSM}$\xspace%
+  \fi
 }
-% Schedule Finding Methods
-\newcommand{\sfmEp}{\textsc{sfm-ep}\xspace}
-\newcommand{\sfmFps}{\textsc{sfm-fps}\xspace}
-\newcommand{\sfmBps}{\textsc{sfm-bps}\xspace}
-% When citing sources in figures and tables
-\newcommand{\source}[2][]{%
-    % #1 = prefix text (optional)
-    % #2 = citation(s)
-    \ifthenelse{\equal{#1}{}}{%
-        Source: #2%
-    }{%
-        Source: #1 #2%
-    }%
-}
-\newcommand{\sources}[2][]{%
-    % #1 = prefix text (optional)
-    % #2 = citation(s)
-    \ifthenelse{\equal{#1}{}}{%
-        Sources: #2%
-    }{%
-        Sources: #1 #2%
-    }%  
-}
-
 
 % Lists
 % Lengths
@@ -385,37 +208,40 @@
 \newcommand{\listEnumerateRefII}{{\alph*}}
 \newcommand{\listInlineEnumerateLabel}{({\roman*})}
 % Global list settings
+\setlist[itemize]{parsep=10pt}
+\setlist[enumerate]{parsep=10pt}
+
 \setlist{%
-    noitemsep,
-    topsep=\listTopSep,
-    parsep=\listParSep,
-    leftmargin=\listAllLeftMarginI,
-    labelsep=\listLabelSep,
+  noitemsep,
+  topsep=\listTopSep,
+  parsep=\listParSep,
+  leftmargin=\listAllLeftMarginI,
+  labelsep=\listLabelSep,
 }
 \setlist[itemize, 1]{%
-    label=\listItemizeLabelI,
+  label=\listItemizeLabelI,
 }
 \setlist[itemize, 2]{%
-    label=\listItemizeLabelII,
-    leftmargin=\listItemizeLeftMarginII,
+  label=\listItemizeLabelII,
+  leftmargin=\listItemizeLeftMarginII,
 }
 \setlist[enumerate, 1]{%
-    label=\listEnumerateLabelI,
-    ref=\listEnumerateRefI,
+  label=\listEnumerateLabelI,
+  ref=\listEnumerateRefI,
 }
 \setlist[enumerate, 2]{%
-    label=\listEnumerateLabelII,
-    ref=\listEnumerateRefII,
-    leftmargin=\listEnumerateLeftMarginII,
+  label=\listEnumerateLabelII,
+  ref=\listEnumerateRefII,
+  leftmargin=\listEnumerateLeftMarginII,
 }
 \newenvironment{inlineEnumerate}
 {%
-    \begin{enumerate*}[%
-            label=\listInlineEnumerateLabel,
-        ]%
-        }
-        {%
-    \end{enumerate*}
+  \begin{enumerate*}[%
+      label=\listInlineEnumerateLabel,
+    ]%
+    }
+    {%
+  \end{enumerate*}
 }
 
 % Timeline
@@ -432,79 +258,79 @@
 \addtolength{\timelineDescWidth}{-3.5em}
 \newenvironment{timeline}
 {%
-    \par\addvspace{\timelineTopSkip}%
-    \hfill%
-    \begin{tabular}{p{\timelineItemWidth}@{\quad}p{\timelineDescWidth}}%
-        }
-        {%
-    \end{tabular}%
-    \par\addvspace{\timelineBottomSkip}%
+  \par\addvspace{\timelineTopSkip}%
+  \hfill%
+  \begin{tabular}{p{\timelineItemWidth}@{\quad}p{\timelineDescWidth}}%
+    }
+    {%
+  \end{tabular}%
+  \par\addvspace{\timelineBottomSkip}%
 }
 \newcommand{\milestone}[3]{%
-    % #1 = Start week
-    % #2 = End week (leave empty if this only spans one week)
-    % #3 = Mile stone
-    \ifthenelse{\equal{#2}{}}{%
-        \raggedleft Week #1: & #3 \\
-    }{%
-        \raggedleft Weeks #1--#2: & #3 \\
-    }
+  % #1 = Start week
+  % #2 = End week (leave empty if this only spans one week)
+  % #3 = Mile stone
+  \ifthenelse{\equal{#2}{}}{%
+    \raggedleft Week #1: & #3 \\
+  }{%
+    \raggedleft Weeks #1--#2: & #3 \\
+  }
 }
 
 % Objectives
 \newenvironment{objectives}
 {%
-    \begin{enumerate}%
-        }
-        {%
-    \end{enumerate}%
+  \begin{enumerate}%
+    }
+    {%
+  \end{enumerate}%
 }
 \newenvironment{subobjectives}
 {%
-    \begin{itemize}[label=\listEnumerateLabelII]%
-        }
-        {%
-    \end{itemize}%
+  \begin{itemize}[label=\listEnumerateLabelII]%
+    }
+    {%
+  \end{itemize}%
 }
 
 % Challenges
 \newenvironment{challenges}
 {%
-    \begin{itemize}[itemsep=\listItemSep]
-        }
-        {%
-    \end{itemize}
+  \begin{itemize}[itemsep=\listItemSep]
+    }
+    {%
+  \end{itemize}
 }
 \newenvironment{challenge_category}[1]
 % #1 = category
 {%
-    \item #1
-    \begin{itemize}[itemsep=\listItemSep]
-        }
-        {%
-    \end{itemize}
+  \item #1
+  \begin{itemize}[itemsep=\listItemSep]
+    }
+    {%
+  \end{itemize}
 }
 \newcommand{\priorityLevel}[1]{\textsc{#1}}
 \newcommand{\challenge}[3]{%
-    % #1 = problem
-    % #2 = description
-    % #3 = priority (Critical, High, Medium, Low)
-    \item \textit{#1} (\priorityLevel{#3}) \\ #2
+  % #1 = problem
+  % #2 = description
+  % #3 = priority (Critical, High, Medium, Low)
+  \item \textit{#1} (\priorityLevel{#3}) \\ #2
 }
 
 % Command options
 \newenvironment{componentOptions}
 {%
-    \begin{trivlist}
-        }
-        {%
-    \end{trivlist}
+  \begin{trivlist}
+    }
+    {%
+  \end{trivlist}
 }
 \newcommand{\option}[2]{%
-    \item[] \hspace{\parindent}{\ttfamily #1}
-    \begin{itemize}
-        \item[] #2
-    \end{itemize}
+  \item[] \hspace{\parindent}{\ttfamily #1}
+  \begin{itemize}
+    \item[] #2
+  \end{itemize}
 }
 
 % List of Abbreviations
@@ -516,15 +342,15 @@
 \addtolength{\abbrDescWidth}{-3em}
 \newenvironment{abbreviations}
 {%
-    \begin{tabular}{p{\abbrItemWidth}p{\abbrDescWidth}}
-        }
-        {%
-    \end{tabular}
+  \begin{tabular}{p{\abbrItemWidth}p{\abbrDescWidth}}
+    }
+    {%
+  \end{tabular}
 }
 \newcommand{\abbrItem}[2]{%
-    % #1 = Abbreviation
-    % #2 = Description
-    #1 & #2 \\
+  % #1 = Abbreviation
+  % #2 = Description
+  #1 & #2 \\
 }
 
 
@@ -532,23 +358,23 @@
 % Texts
 \newenvironment{introduction}
 {%
-    \begin{minipage}{\textwidth}%
-        \itshape%
-        }
-        {%
-    \end{minipage}%
-    \par\addvspace{2\baselineskip plus 0.2\baselineskip minus 0.2\baselineskip}%
+  \begin{minipage}{\textwidth}%
+    \itshape%
+    }
+    {%
+  \end{minipage}%
+  \par\addvspace{2\baselineskip plus 0.2\baselineskip minus 0.2\baselineskip}%
 }
 \newenvironment{warning}
 {%
-    {\warningColor\scshape Warning!}
-    \par\addvspace{0.5\baselineskip}
-    \begin{minipage}{\textwidth}%
-        \itshape%
-        }
-        {%
-    \end{minipage}%
-    \par\addvspace{2\baselineskip}%
+  {\warningColor\scshape Warning!}
+  \par\addvspace{0.5\baselineskip}
+  \begin{minipage}{\textwidth}%
+    \itshape%
+    }
+    {%
+  \end{minipage}%
+  \par\addvspace{2\baselineskip}%
 }
 
 % TODO command (for drafting only)
@@ -561,154 +387,152 @@
 % next page", etc., and only use "... on page XX" when necessary.
 \makeatletter
 \AtBeginDocument{%
-    \patchcmd{\NR@@vpageref}{\reftextfacebefore}{\unskip}%
-    {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
-    \patchcmd{\NR@@vpageref}{\reftextfaceafter}{\unskip}%
-    {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
-    \patchcmd{\NR@@vpageref}{\reftextbefore}{\unskip}%
-    {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
-    \patchcmd{\NR@@vpageref}{\reftextbefore}{\unskip}%
-    {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
-    \patchcmd{\NR@@vpageref}{\reftextafter}{\unskip}%
-    {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
-    \patchcmd{\NR@@vpageref}{\reftextafter}{\unskip}%
-    {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
+  \patchcmd{\NR@@vpageref}{\reftextfacebefore}{\unskip}%
+  {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
+  \patchcmd{\NR@@vpageref}{\reftextfaceafter}{\unskip}%
+  {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
+  \patchcmd{\NR@@vpageref}{\reftextbefore}{\unskip}%
+  {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
+  \patchcmd{\NR@@vpageref}{\reftextbefore}{\unskip}%
+  {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
+  \patchcmd{\NR@@vpageref}{\reftextafter}{\unskip}%
+  {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
+  \patchcmd{\NR@@vpageref}{\reftextafter}{\unskip}%
+  {\typeout{*** SUCCESS ***}}{\typeout{*** FAIL ***}}%
 }
 \makeatother
 % Figures
 \newcommand{\labelFigure}[1]{%
-    % #1 = label
-    \label{fig:#1}%
+  % #1 = label
+  \label{fig:#1}%
 }
 \newcommand{\refFigure}[1]{%
-    % #1 = reference
-    \figurename~\vref{fig:#1}\xspace%
+  % #1 = reference
+  \figurename~\vref{fig:#1}\xspace%
 }
 \newcommand{\refFigureOnly}[1]{%
-    % #1 = reference
-    \figurename~\ref{fig:#1}\xspace%
+  % #1 = reference
+  \figurename~\ref{fig:#1}\xspace%
 }
 \newcommand{\refSubfigureOnly}[1]{%
-    % #1 = reference
-    \subcaptionref{fig:#1}\xspace%
+  % #1 = reference
+  \subcaptionref{fig:#1}\xspace%
 }
 % Tables
 \newcommand{\labelTable}[1]{%
-    % #1 = label
-    \label{tab:#1}%
+  % #1 = label
+  \label{tab:#1}%
 }
 \newcommand{\refTable}[1]{%
-    % #1 = reference
-    \tablename~\vref{tab:#1}\xspace%
+  % #1 = reference
+  \tablename~\vref{tab:#1}\xspace%
 }
 \newcommand{\refTableOnly}[1]{%
-    % #1 = reference
-    \tablename~\ref{tab:#1}\xspace%
+  % #1 = reference
+  \tablename~\ref{tab:#1}\xspace%
 }
 \newcommand{\refSubtableOnly}[1]{%
-    % #1 = reference
-    \subcaptionref{tab:#1}\xspace%
+  % #1 = reference
+  \subcaptionref{tab:#1}\xspace%
 }
 % Code
 \newcommand{\refListing}[1]{%
-    % #1 = reference
-    \lstlistingname~\vref{lst:#1}\xspace%
+  % #1 = reference
+  \lstlistingname~\vref{lst:#1}\xspace%
 }
 \newcommand{\refListingOnly}[1]{%
-    % #1 = reference
-    \lstlistingname~\ref{lst:#1}\xspace%
+  % #1 = reference
+  \lstlistingname~\ref{lst:#1}\xspace%
 }
 % Lists
 \newcommand{\labelList}[1]{%
-    % #1 = label
-    \label{list:#1}%
+  % #1 = label
+  \label{list:#1}%
 }
 \newcommand{\refList}[1]{%
-    % #1 = reference
-    List~\vref{list:#1}\xspace%
+  % #1 = reference
+  List~\vref{list:#1}\xspace%
 }
 \newcommand{\refListOnly}[1]{%
-    % #1 = reference
-    List~\ref{list:#1}\xspace%
+  % #1 = reference
+  List~\ref{list:#1}\xspace%
 }
 % List items
 \newcommand{\labelListItem}[1]{%
-    % #1 = label
-    \label{list:item:#1}%
+  % #1 = label
+  \label{list:item:#1}%
 }
 \newcommand{\refListItem}[1]{%
-    % #1 = reference
-    \vref{list:item:#1}\xspace%
+  % #1 = reference
+  \vref{list:item:#1}\xspace%
 }
 \newcommand{\refListItemOnly}[1]{%
-    % #1 = reference
-    \ref{list:item:#1}\xspace%
+  % #1 = reference
+  \ref{list:item:#1}\xspace%
 }
 % Parts
 \newcommand{\labelPart}[1]{%
-    % #1 = label
-    \label{chap:#1}%
+  % #1 = label
+  \label{chap:#1}%
 }
 \newcommand{\refPart}[1]{%
-    % #1 = reference
-    Part~\vref{chap:#1}\xspace%
+  % #1 = reference
+  Part~\vref{chap:#1}\xspace%
 }
 \newcommand{\refPartOnly}[1]{% Doesn't include the page referencing
-    % #1 = reference
-    Part~\ref{chap:#1}\xspace%
+  % #1 = reference
+  Part~\ref{chap:#1}\xspace%
 }
 % Chapters
 \newcommand{\labelChapter}[1]{%
-    % #1 = label
-    \label{chap:#1}%
+  % #1 = label
+  \label{chap:#1}%
 }
 \newcommand{\refChapter}[1]{%
-    % #1 = reference
-    Chapter~\vref{chap:#1}\xspace%
+  % #1 = reference
+  Chapter~\vref{chap:#1}\xspace%
 }
 \newcommand{\refChapterOnly}[1]{% Doesn't include the page referencing
-    % #1 = reference
-    Chapter~\ref{chap:#1}\xspace%
+  % #1 = reference
+  Chapter~\ref{chap:#1}\xspace%
 }
 % Sections
 \newcommand{\labelSection}[1]{%
-    % #1 = label
-    \label{sec:#1}%
+  % #1 = label
+  \label{sec:#1}%
 }
 \newcommand{\refSection}[1]{%
-    % #1 = reference
-    Section~\vref{sec:#1}\xspace%
+  % #1 = reference
+  Section~\vref{sec:#1}\xspace%
 }
 \newcommand{\refSectionOnly}[1]{% Doesn't include the page referencing
-    % #1 = reference
-    Section~\ref{sec:#1}\xspace%
+  % #1 = reference
+  Section~\ref{sec:#1}\xspace%
 }
 % Appendices
 \newcommand{\labelAppendix}[1]{%
-    % #1 = label
-    \label{appen:#1}%
+  % #1 = label
+  \label{appen:#1}%
 }
 \newcommand{\refAppendix}[1]{%
-    % #1 = reference
-    Appendix~\vref{appen:#1}\xspace%
+  % #1 = reference
+  Appendix~\vref{appen:#1}\xspace%
 }
 \newcommand{\refAppendixOnly}[1]{% Doesn't include the page referencing
-    % #1 = reference
-    Appendix~\ref{appen:#1}\xspace%
+  % #1 = reference
+  Appendix~\ref{appen:#1}\xspace%
 }
 
 % Command for reverting to normal number style
 \newcommand\normalNumberStyle{%
-    \renewcommand{\rmdefault}{jkp}%
-    \renewcommand{\sfdefault}{jkpss}%
-    \normalfont
+  \renewcommand{\rmdefault}{jkp}%
+  \renewcommand{\sfdefault}{jkpss}%
+  \normalfont
 }
-\normalNumberStyle
-
 
 % Command for getting current time stamp
 \newcommand{\getTimestamp}{%
-    \dashdate\today~\currenttime%
+  \dashdate\today~\currenttime%
 }
 
 % Command for writing out email addresses
@@ -720,23 +544,25 @@
 %    DOCUMENT CUSTOMIZATIONS
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-% Set left and right margins to equal ratio
-
-\usepackage{geometry}
-
-
 % Rules
 \newcommand{\thinRule}{\rule{\textwidth}{0.25pt}}
 
 % Customize heading appearances
 % Define styles
+\makeatletter
+\renewcommand\chapter{\thispagestyle{plain}%
+  \global\@topnum\z@
+  \@afterindentfalse
+  \secdef\@chapter\@schapter}
+\makeatother
+\counterwithout{section}{chapter}
 \newcommand{\partSize}{\Huge}
 \newcommand{\partStyle}{\lsstyle\scshape}
-\newcommand{\chapterSize}{\Huge}
-\newcommand{\chapterStyle}{\lsstyle\scshape}
-\newcommand{\chapterAfter}{\vspace*{-10pt}\thinRule}
+\newcommand{\chapterSize}{\LARGE}
+\newcommand{\chapterStyle}{}
+\newcommand{\chapterAfter}{\vspace*{-15pt}\thinRule}
 \newcommand{\sectionSize}{\large}
-\newcommand{\sectionStyle}{\lsstyle\scshape\MakeTextLowercase}
+\newcommand{\sectionStyle}{\itshape}
 \newcommand{\subsectionSize}{\normalfont}
 \newcommand{\subsectionStyle}{\itshape}
 \newcommand{\subsubsectionSize}{\normalfont}
@@ -746,11 +572,11 @@
 \newlength{\chapterNumSizePt}
 \setlength{\chapterNumSizePt}{60pt}
 \newcommand{\partNumSize}{%
-    \fontsize{\partNumSizePt}{1.2\partNumSizePt}\selectfont%
+  \fontsize{\partNumSizePt}{1.2\partNumSizePt}\selectfont%
 }
 \newcommand{\partNumStyle}{\partChapterNumColor}
 \newcommand{\chapterNumSize}{%
-    \fontsize{\chapterNumSizePt}{1.2\chapterNumSizePt}\selectfont%
+  \fontsize{\chapterNumSizePt}{1.2\chapterNumSizePt}\selectfont%
 }
 \newcommand{\chapterNumStyle}{\partChapterNumColor}
 % Customize parts
@@ -758,31 +584,31 @@
 \renewcommand{\partnumfont}{\partNumSize\partNumStyle}
 \renewcommand{\printpartname}{}
 \renewcommand{\printparttitle}[1]{%
-    \normalfont\normalcolor\partnamefont #1
+  \normalfont\normalcolor\partnamefont #1
 }
 % Customize chapters
 \makeatletter
-\setlength{\beforechapskip}{-5pt}
+\setlength{\beforechapskip}{2pt}
 \renewcommand*{\chapterheadstart}{\vspace*{\beforechapskip}}
 \setlength{\afterchapskip}{3ex}
 \setlength{\midchapskip}{3ex}
 \renewcommand*{\chapnamefont}{%
-    \Large\flushright\chapterStyle\partChapterNumColor%
+  \Large\flushright\chapterStyle\partChapterNumColor%
 }
 \renewcommand*{\chapnumfont}{\chapterNumSize\chapterNumStyle}
 \renewcommand*{\chaptitlefont}{%
-    \normalfont\flushleft\normalcolor\chapterSize\chapterStyle%
+  \normalfont\flushleft\normalcolor\chapterSize\chapterStyle%
 }
 \renewcommand*{\printchaptername}{%
-    \chapnamefont\MakeTextLowercase{\@chapapp}%
+  \chapnamefont\MakeTextLowercase{\@chapapp}%
 }
 \renewcommand*{\chapternamenum}{\quad}
 \renewcommand*{\printchapternum}{%
-    \chapnumfont\textls[-75]{\classicstylenums{\thechapter}}%
+  \chapnumfont\textls[-75]{\classicstylenums{\thechapter}}%
 }
 \renewcommand*{\printchaptertitle}[1]{%
-    \chaptitlefont #1
-    \chapterAfter
+  \chaptitlefont #1
+  \chapterAfter
 }
 \makeatother
 % Customize sections and subsections
@@ -793,14 +619,13 @@
 \newcommand{\mysubsection}{{\normalfont\subsectionSize\thesubsection}}
 \setsubsubsecheadstyle{\subsubsectionSize\subsubsectionStyle}
 \newcommand{\mysubsubsection}{{\normalfont\subsubsectionSize\thesubsubsection}}
-\setaftersecskip{5pt}
 
 % Customize "Table of ..." appearance
 % Customize headings
 \newcommand{\renewPrintXTitle}[1]{%
-    \renewcommand{#1}[1]{%
-        \printchaptertitle{##1}%
-    }%
+  \renewcommand{#1}[1]{%
+    \printchaptertitle{##1}%
+  }%
 }
 \renewPrintXTitle{\printtoctitle}
 \renewPrintXTitle{\printlottitle}
@@ -889,8 +714,6 @@
 
 % Use numbering down until and including subsubsections
 \setsecnumdepth{subsubsection}
-% REMOVE COUNTING FROM 0!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-\counterwithout{section}{chapter}
 
 % Set ToC to include subsections
 \setcounter{tocdepth}{2}
@@ -907,10 +730,9 @@
 \captionwidth{\captionWidthRatio\textwidth}
 
 % Customize drop caps
-
 \setcounter{DefaultLines}{2}
 \renewcommand{\LettrineFontHook}{\dropCapColor}
-\renewcommand{\DefaultFindent}{1pt}
+\renewcommand{\DefaultFindent}{0pt}
 \renewcommand{\DefaultNindent}{0pt}
 
 % Do not use old-style numbers for typewriter fonts
@@ -919,7 +741,7 @@
 
 % Redefine date/time format
 \newdateformat{dashdate}{%
-    \THEYEAR-\twodigit{\THEMONTH}-\twodigit{\THEDAY}%
+  \THEYEAR-\twodigit{\THEMONTH}-\twodigit{\THEDAY}%
 }
 \renewcommand{\timeseparator}{:}
 \settimeformat{hhmmsstime}
@@ -948,3 +770,15 @@
 \newcommand{\codeCommentsColor}{\color[rgb]{0.251, 0.275, 0.086}}
 \newcommand{\warningColor}{\color[rgb]{1.0, 0.0, 0.0}}
 \newcommand{\todoColor}{\color[rgb]{1.0, 0.0, 0.0}}
+
+\definecolor{ehu_blue}{HTML}{376092}
+\definecolor{link_color}{HTML}{36AEB4}
+\definecolor{reference_color}{HTML}{0F3133}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=reference_color,
+  citecolor=reference_color,
+  filecolor=link_color,
+  urlcolor=link_color,
+}

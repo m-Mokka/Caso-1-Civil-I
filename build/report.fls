@@ -1,380 +1,425 @@
-PWD a:\TEXts\Prácticas\Civil I\New folder
+PWD a:\TEXts\Prácticas\Civil I\Ayuda
 INPUT C:\Users\Iker\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT a:\TEXts\Prácticas\Civil I\New folder\report.tex
-OUTPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.log
-INPUT A:\MIKTEX\tex\latex\memoir\memoir.cls
-INPUT A:\MIKTEX\tex\latex\memoir\memoir.cls
-INPUT A:\MIKTEX\tex\latex\xpatch\xpatch.sty
-INPUT A:\MIKTEX\tex\latex\xpatch\xpatch.sty
-INPUT A:\MIKTEX\tex\latex\l3kernel\expl3.sty
-INPUT A:\MIKTEX\tex\latex\l3kernel\expl3.sty
-INPUT A:\MIKTEX\tex\latex\l3backend\l3backend-pdftex.def
-INPUT A:\MIKTEX\tex\latex\l3backend\l3backend-pdftex.def
-INPUT A:\MIKTEX\tex\latex\l3packages\xparse\xparse.sty
-INPUT A:\MIKTEX\tex\latex\l3packages\xparse\xparse.sty
-INPUT A:\MIKTEX\tex\latex\etoolbox\etoolbox.sty
-INPUT A:\MIKTEX\tex\latex\etoolbox\etoolbox.sty
-INPUT A:\MIKTEX\tex\generic\iftex\iftex.sty
-INPUT A:\MIKTEX\tex\generic\iftex\iftex.sty
-INPUT A:\MIKTEX\tex\latex\memoir\mem12.clo
-INPUT A:\MIKTEX\tex\latex\memoir\mem12.clo
-INPUT A:\MIKTEX\tex\latex\memoir\mem12.clo
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmr12.tfm
-INPUT A:\MIKTEX\tex\latex\tools\array.sty
-INPUT A:\MIKTEX\tex\latex\tools\array.sty
-INPUT A:\MIKTEX\tex\latex\tools\dcolumn.sty
-INPUT A:\MIKTEX\tex\latex\tools\dcolumn.sty
-INPUT A:\MIKTEX\tex\latex\tools\delarray.sty
-INPUT A:\MIKTEX\tex\latex\tools\delarray.sty
-INPUT A:\MIKTEX\tex\latex\tools\tabularx.sty
-INPUT A:\MIKTEX\tex\latex\tools\tabularx.sty
-INPUT A:\MIKTEX\tex\latex\booktabs\booktabs.sty
-INPUT A:\MIKTEX\tex\latex\booktabs\booktabs.sty
-INPUT A:\MIKTEX\tex\latex\hyperref\nameref.sty
-INPUT A:\MIKTEX\tex\latex\hyperref\nameref.sty
-INPUT A:\MIKTEX\tex\latex\refcount\refcount.sty
-INPUT A:\MIKTEX\tex\latex\refcount\refcount.sty
-INPUT A:\MIKTEX\tex\generic\ltxcmds\ltxcmds.sty
-INPUT A:\MIKTEX\tex\generic\ltxcmds\ltxcmds.sty
-INPUT A:\MIKTEX\tex\generic\infwarerr\infwarerr.sty
-INPUT A:\MIKTEX\tex\generic\infwarerr\infwarerr.sty
-INPUT A:\MIKTEX\tex\generic\gettitlestring\gettitlestring.sty
-INPUT A:\MIKTEX\tex\generic\gettitlestring\gettitlestring.sty
-INPUT A:\MIKTEX\tex\latex\kvoptions\kvoptions.sty
-INPUT A:\MIKTEX\tex\latex\kvoptions\kvoptions.sty
-INPUT A:\MIKTEX\tex\latex\graphics\keyval.sty
-INPUT A:\MIKTEX\tex\latex\graphics\keyval.sty
-INPUT A:\MIKTEX\tex\latex\kvsetkeys\kvsetkeys.sty
-INPUT A:\MIKTEX\tex\latex\kvsetkeys\kvsetkeys.sty
-INPUT A:\MIKTEX\tex\latex\tools\verbatim.sty
-INPUT A:\MIKTEX\tex\latex\tools\verbatim.sty
-INPUT A:\MIKTEX\tex\latex\base\shortvrb.sty
-INPUT A:\MIKTEX\tex\latex\base\shortvrb.sty
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmr10.tfm
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\report.tex
+OUTPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.log
+INPUT A:\MiKTeX\tex\latex\memoir\memoir.cls
+INPUT A:\MiKTeX\tex\latex\memoir\memoir.cls
+INPUT A:\MiKTeX\tex\latex\xpatch\xpatch.sty
+INPUT A:\MiKTeX\tex\latex\xpatch\xpatch.sty
+INPUT A:\MiKTeX\tex\latex\l3kernel\expl3.sty
+INPUT A:\MiKTeX\tex\latex\l3kernel\expl3.sty
+INPUT A:\MiKTeX\tex\latex\l3backend\l3backend-pdftex.def
+INPUT A:\MiKTeX\tex\latex\l3backend\l3backend-pdftex.def
+INPUT A:\MiKTeX\tex\latex\l3packages\xparse\xparse.sty
+INPUT A:\MiKTeX\tex\latex\l3packages\xparse\xparse.sty
+INPUT A:\MiKTeX\tex\latex\etoolbox\etoolbox.sty
+INPUT A:\MiKTeX\tex\latex\etoolbox\etoolbox.sty
+INPUT A:\MiKTeX\tex\generic\iftex\iftex.sty
+INPUT A:\MiKTeX\tex\generic\iftex\iftex.sty
+INPUT A:\MiKTeX\tex\latex\memoir\mem12.clo
+INPUT A:\MiKTeX\tex\latex\memoir\mem12.clo
+INPUT A:\MiKTeX\tex\latex\memoir\mem12.clo
+INPUT A:\MiKTeX\fonts\tfm\public\cm\cmr12.tfm
+INPUT A:\MiKTeX\tex\latex\tools\array.sty
+INPUT A:\MiKTeX\tex\latex\tools\array.sty
+INPUT A:\MiKTeX\tex\latex\tools\dcolumn.sty
+INPUT A:\MiKTeX\tex\latex\tools\dcolumn.sty
+INPUT A:\MiKTeX\tex\latex\tools\delarray.sty
+INPUT A:\MiKTeX\tex\latex\tools\delarray.sty
+INPUT A:\MiKTeX\tex\latex\tools\tabularx.sty
+INPUT A:\MiKTeX\tex\latex\tools\tabularx.sty
+INPUT A:\MiKTeX\tex\latex\booktabs\booktabs.sty
+INPUT A:\MiKTeX\tex\latex\booktabs\booktabs.sty
+INPUT A:\MiKTeX\tex\latex\hyperref\nameref.sty
+INPUT A:\MiKTeX\tex\latex\hyperref\nameref.sty
+INPUT A:\MiKTeX\tex\latex\refcount\refcount.sty
+INPUT A:\MiKTeX\tex\latex\refcount\refcount.sty
+INPUT A:\MiKTeX\tex\generic\ltxcmds\ltxcmds.sty
+INPUT A:\MiKTeX\tex\generic\ltxcmds\ltxcmds.sty
+INPUT A:\MiKTeX\tex\generic\infwarerr\infwarerr.sty
+INPUT A:\MiKTeX\tex\generic\infwarerr\infwarerr.sty
+INPUT A:\MiKTeX\tex\generic\gettitlestring\gettitlestring.sty
+INPUT A:\MiKTeX\tex\generic\gettitlestring\gettitlestring.sty
+INPUT A:\MiKTeX\tex\latex\kvoptions\kvoptions.sty
+INPUT A:\MiKTeX\tex\latex\kvoptions\kvoptions.sty
+INPUT A:\MiKTeX\tex\latex\graphics\keyval.sty
+INPUT A:\MiKTeX\tex\latex\graphics\keyval.sty
+INPUT A:\MiKTeX\tex\latex\kvsetkeys\kvsetkeys.sty
+INPUT A:\MiKTeX\tex\latex\kvsetkeys\kvsetkeys.sty
+INPUT A:\MiKTeX\tex\latex\tools\verbatim.sty
+INPUT A:\MiKTeX\tex\latex\tools\verbatim.sty
+INPUT A:\MiKTeX\tex\latex\base\shortvrb.sty
+INPUT A:\MiKTeX\tex\latex\base\shortvrb.sty
+INPUT A:\MiKTeX\fonts\tfm\public\cm\cmr10.tfm
 INPUT .\mypreamble.sty
 INPUT mypreamble.sty
-INPUT A:\MIKTEX\tex\latex\base\fontenc.sty
-INPUT A:\MIKTEX\tex\latex\base\fontenc.sty
-INPUT A:\MIKTEX\fonts\tfm\jknappen\ec\ecrm1200.tfm
-INPUT A:\MIKTEX\tex\generic\babel\babel.sty
-INPUT A:\MIKTEX\tex\generic\babel\babel.sty
-INPUT A:\MIKTEX\tex\generic\babel\txtbabel.def
-INPUT A:\MIKTEX\tex\latex\arabi\bblopts.cfg
-INPUT A:\MIKTEX\tex\latex\arabi\bblopts.cfg
-INPUT A:\MIKTEX\tex\latex\arabi\bblopts.cfg
-INPUT A:\MIKTEX\tex\latex\babel-spanish\spanish.ldf
-INPUT A:\MIKTEX\tex\latex\babel-spanish\spanish.ldf
-INPUT A:\MIKTEX\tex\latex\babel-spanish\spanish.ldf
-INPUT A:\MIKTEX\tex\generic\babel\locale\es\babel-spanish.tex
-INPUT A:\MIKTEX\tex\generic\babel\locale\es\babel-spanish.tex
-INPUT A:\MIKTEX\tex\generic\babel\locale\es\babel-spanish.tex
-INPUT A:\MIKTEX\tex\generic\babel\locale\es\babel-es.ini
-INPUT A:\MIKTEX\tex\latex\csquotes\csquotes.sty
-INPUT A:\MIKTEX\tex\latex\csquotes\csquotes.sty
-INPUT A:\MIKTEX\tex\latex\csquotes\csquotes.def
-INPUT A:\MIKTEX\tex\latex\csquotes\csquotes.def
-INPUT A:\MIKTEX\tex\latex\csquotes\csquotes.def
-INPUT A:\MIKTEX\tex\latex\csquotes\csquotes.cfg
-INPUT A:\MIKTEX\tex\latex\csquotes\csquotes.cfg
-INPUT A:\MIKTEX\tex\latex\csquotes\csquotes.cfg
-INPUT A:\MIKTEX\tex\latex\biblatex\biblatex.sty
-INPUT A:\MIKTEX\tex\latex\biblatex\biblatex.sty
-INPUT A:\MIKTEX\tex\generic\pdftexcmds\pdftexcmds.sty
-INPUT A:\MIKTEX\tex\generic\pdftexcmds\pdftexcmds.sty
-INPUT A:\MIKTEX\tex\latex\logreq\logreq.sty
-INPUT A:\MIKTEX\tex\latex\logreq\logreq.sty
-INPUT A:\MIKTEX\tex\latex\logreq\logreq.def
-INPUT A:\MIKTEX\tex\latex\logreq\logreq.def
-INPUT A:\MIKTEX\tex\latex\logreq\logreq.def
-INPUT A:\MIKTEX\tex\latex\base\ifthen.sty
-INPUT A:\MIKTEX\tex\latex\base\ifthen.sty
-INPUT A:\MIKTEX\tex\latex\url\url.sty
-INPUT A:\MIKTEX\tex\latex\url\url.sty
-INPUT A:\MIKTEX\tex\latex\biblatex\blx-dm.def
-INPUT A:\MIKTEX\tex\latex\biblatex\blx-dm.def
-INPUT A:\MIKTEX\tex\latex\biblatex\blx-dm.def
-INPUT A:\MIKTEX\tex\latex\biblatex-apa\apa.dbx
-INPUT A:\MIKTEX\tex\latex\biblatex-apa\apa.dbx
-INPUT A:\MIKTEX\tex\latex\biblatex-apa\apa.dbx
-INPUT A:\MIKTEX\tex\latex\biblatex\blx-compat.def
-INPUT A:\MIKTEX\tex\latex\biblatex\blx-compat.def
-INPUT A:\MIKTEX\tex\latex\biblatex\blx-compat.def
-INPUT A:\MIKTEX\tex\latex\biblatex\biblatex.def
-INPUT A:\MIKTEX\tex\latex\biblatex\biblatex.def
-INPUT A:\MIKTEX\tex\latex\biblatex\biblatex.def
-INPUT A:\MIKTEX\tex\latex\biblatex-apa\apa.bbx
-INPUT A:\MIKTEX\tex\latex\biblatex-apa\apa.bbx
-INPUT A:\MIKTEX\tex\latex\biblatex-apa\apa.bbx
-INPUT A:\MIKTEX\tex\latex\biblatex\bbx\standard.bbx
-INPUT A:\MIKTEX\tex\latex\biblatex\bbx\standard.bbx
-INPUT A:\MIKTEX\tex\latex\biblatex\bbx\standard.bbx
-INPUT A:\MIKTEX\tex\latex\biblatex\cbx\authoryear.cbx
-INPUT A:\MIKTEX\tex\latex\biblatex\cbx\authoryear.cbx
-INPUT A:\MIKTEX\tex\latex\biblatex\cbx\authoryear.cbx
-INPUT A:\MIKTEX\tex\latex\biblatex\biblatex.cfg
-INPUT A:\MIKTEX\tex\latex\biblatex\biblatex.cfg
-INPUT A:\MIKTEX\tex\latex\biblatex\biblatex.cfg
-INPUT A:\MIKTEX\tex\latex\biblatex\blx-case-expl3.sty
-INPUT A:\MIKTEX\tex\latex\biblatex\blx-case-expl3.sty
-INPUT A:\MIKTEX\tex\latex\microtype\microtype.sty
-INPUT A:\MIKTEX\tex\latex\microtype\microtype.sty
-INPUT A:\MIKTEX\tex\latex\microtype\microtype-pdftex.def
-INPUT A:\MIKTEX\tex\latex\microtype\microtype-pdftex.def
-INPUT A:\MIKTEX\tex\latex\microtype\microtype-pdftex.def
-INPUT A:\MIKTEX\tex\latex\microtype\microtype.cfg
-INPUT A:\MIKTEX\tex\latex\microtype\microtype.cfg
-INPUT A:\MIKTEX\tex\latex\microtype\microtype.cfg
-INPUT A:\MIKTEX\tex\latex\textcase\textcase.sty
-INPUT A:\MIKTEX\tex\latex\textcase\textcase.sty
-INPUT A:\MIKTEX\tex\latex\enumitem\enumitem.sty
-INPUT A:\MIKTEX\tex\latex\enumitem\enumitem.sty
-INPUT A:\MIKTEX\tex\latex\tools\xspace.sty
-INPUT A:\MIKTEX\tex\latex\tools\xspace.sty
-INPUT A:\MIKTEX\tex\latex\graphics\graphicx.sty
-INPUT A:\MIKTEX\tex\latex\graphics\graphicx.sty
-INPUT A:\MIKTEX\tex\latex\graphics\graphics.sty
-INPUT A:\MIKTEX\tex\latex\graphics\graphics.sty
-INPUT A:\MIKTEX\tex\latex\graphics\trig.sty
-INPUT A:\MIKTEX\tex\latex\graphics\trig.sty
-INPUT A:\MIKTEX\tex\latex\graphics-cfg\graphics.cfg
-INPUT A:\MIKTEX\tex\latex\graphics-cfg\graphics.cfg
-INPUT A:\MIKTEX\tex\latex\graphics-cfg\graphics.cfg
-INPUT A:\MIKTEX\tex\latex\graphics-def\pdftex.def
-INPUT A:\MIKTEX\tex\latex\graphics-def\pdftex.def
-INPUT A:\MIKTEX\tex\latex\graphics-def\pdftex.def
-INPUT A:\MIKTEX\tex\latex\amsmath\amsmath.sty
-INPUT A:\MIKTEX\tex\latex\amsmath\amsmath.sty
-INPUT A:\MIKTEX\tex\latex\amsmath\amsopn.sty
-INPUT A:\MIKTEX\tex\latex\amsmath\amstext.sty
-INPUT A:\MIKTEX\tex\latex\amsmath\amstext.sty
-INPUT A:\MIKTEX\tex\latex\amsmath\amsgen.sty
-INPUT A:\MIKTEX\tex\latex\amsmath\amsgen.sty
-INPUT A:\MIKTEX\tex\latex\amsmath\amsbsy.sty
-INPUT A:\MIKTEX\tex\latex\amsmath\amsbsy.sty
-INPUT A:\MIKTEX\tex\latex\amsmath\amsopn.sty
-INPUT A:\MIKTEX\tex\latex\amscls\amsthm.sty
-INPUT A:\MIKTEX\tex\latex\amscls\amsthm.sty
-INPUT A:\MIKTEX\tex\latex\psnfss\pifont.sty
-INPUT A:\MIKTEX\tex\latex\psnfss\pifont.sty
-INPUT A:\MIKTEX\tex\latex\psnfss\upzd.fd
-INPUT A:\MIKTEX\tex\latex\psnfss\upzd.fd
-INPUT A:\MIKTEX\tex\latex\psnfss\upzd.fd
-INPUT A:\MIKTEX\fonts\tfm\adobe\zapfding\pzdr.tfm
-INPUT A:\MIKTEX\tex\latex\psnfss\upsy.fd
-INPUT A:\MIKTEX\tex\latex\psnfss\upsy.fd
-INPUT A:\MIKTEX\tex\latex\psnfss\upsy.fd
-INPUT A:\MIKTEX\fonts\tfm\adobe\symbol\psyr.tfm
-INPUT A:\MIKTEX\tex\latex\tools\varioref.sty
-INPUT A:\MIKTEX\tex\latex\tools\varioref.sty
-INPUT A:\MIKTEX\tex\latex\lettrine\lettrine.sty
-INPUT A:\MIKTEX\tex\latex\lettrine\lettrine.sty
-INPUT A:\MIKTEX\tex\latex\l3packages\xfp\xfp.sty
-INPUT A:\MIKTEX\tex\latex\l3packages\xfp\xfp.sty
-INPUT A:\MIKTEX\tex\latex\lettrine\lettrine.cfg
-INPUT A:\MIKTEX\tex\latex\lettrine\lettrine.cfg
-INPUT A:\MIKTEX\tex\latex\lettrine\lettrine.cfg
-INPUT A:\MIKTEX\tex\latex\lipsum\lipsum.sty
-INPUT A:\MIKTEX\tex\latex\lipsum\lipsum.sty
-INPUT A:\MIKTEX\tex\latex\l3packages\l3keys2e\l3keys2e.sty
-INPUT A:\MIKTEX\tex\latex\l3packages\l3keys2e\l3keys2e.sty
-INPUT A:\MIKTEX\tex\latex\lipsum\lipsum.ltd.tex
-INPUT A:\MIKTEX\tex\latex\lipsum\lipsum.ltd.tex
-INPUT A:\MIKTEX\tex\latex\relsize\relsize.sty
-INPUT A:\MIKTEX\tex\latex\relsize\relsize.sty
-INPUT A:\MIKTEX\tex\latex\svn-multi\svn-multi.sty
-INPUT A:\MIKTEX\tex\latex\svn-multi\svn-multi.sty
-INPUT A:\MIKTEX\tex\latex\siunitx\siunitx.sty
-INPUT A:\MIKTEX\tex\latex\siunitx\siunitx.sty
-INPUT A:\MIKTEX\tex\latex\translations\translations.sty
-INPUT A:\MIKTEX\tex\latex\translations\translations.sty
-INPUT A:\MIKTEX\tex\latex\footmisc\footmisc.sty
-INPUT A:\MIKTEX\tex\latex\footmisc\footmisc.sty
-INPUT A:\MIKTEX\tex\latex\xstring\xstring.sty
-INPUT A:\MIKTEX\tex\latex\xstring\xstring.sty
-INPUT A:\MIKTEX\tex\generic\xstring\xstring.tex
-INPUT A:\MIKTEX\tex\latex\multirow\multirow.sty
-INPUT A:\MIKTEX\tex\latex\multirow\multirow.sty
-INPUT A:\MIKTEX\tex\latex\datetime\datetime.sty
-INPUT A:\MIKTEX\tex\latex\datetime\datetime.sty
-INPUT A:\MIKTEX\tex\latex\fmtcount\fmtcount.sty
-INPUT A:\MIKTEX\tex\latex\fmtcount\fmtcount.sty
-INPUT A:\MIKTEX\tex\latex\xkeyval\xkeyval.sty
-INPUT A:\MIKTEX\tex\latex\xkeyval\xkeyval.sty
-INPUT A:\MIKTEX\tex\generic\xkeyval\xkeyval.tex
-INPUT A:\MIKTEX\tex\generic\xkeyval\xkvutils.tex
-INPUT A:\MIKTEX\tex\latex\fmtcount\fcprefix.sty
-INPUT A:\MIKTEX\tex\latex\fmtcount\fcprefix.sty
-INPUT A:\MIKTEX\tex\latex\fmtcount\fcnumparser.sty
-INPUT A:\MIKTEX\tex\latex\fmtcount\fcnumparser.sty
-INPUT A:\MIKTEX\tex\latex\fmtcount\fc-spanish.def
-INPUT A:\MIKTEX\tex\latex\fmtcount\fc-spanish.def
-INPUT A:\MIKTEX\tex\latex\fmtcount\fc-spanish.def
-INPUT A:\MIKTEX\tex\latex\datetime\datetime-defaults.sty
-INPUT A:\MIKTEX\tex\latex\datetime\datetime-defaults.sty
-INPUT A:\MIKTEX\tex\latex\datetime\dt-spanish.def
-INPUT A:\MIKTEX\tex\latex\datetime\dt-spanish.def
-INPUT A:\MIKTEX\tex\latex\datetime\dt-spanish.def
-INPUT A:\MIKTEX\tex\latex\ragged2e\ragged2e.sty
-INPUT A:\MIKTEX\tex\latex\ragged2e\ragged2e.sty
-INPUT A:\MIKTEX\tex\latex\units\nicefrac.sty
-INPUT A:\MIKTEX\tex\latex\units\nicefrac.sty
-INPUT A:\MIKTEX\tex\latex\listings\listings.sty
-INPUT A:\MIKTEX\tex\latex\listings\listings.sty
-INPUT A:\MIKTEX\tex\latex\listings\lstpatch.sty
-INPUT A:\MIKTEX\tex\latex\listings\lstpatch.sty
-INPUT A:\MIKTEX\tex\latex\listings\lstpatch.sty
-INPUT A:\MIKTEX\tex\latex\listings\lstmisc.sty
-INPUT A:\MIKTEX\tex\latex\listings\lstmisc.sty
-INPUT A:\MIKTEX\tex\latex\listings\lstmisc.sty
-INPUT A:\MIKTEX\tex\latex\listings\listings.cfg
-INPUT A:\MIKTEX\tex\latex\listings\listings.cfg
-INPUT A:\MIKTEX\tex\latex\listings\listings.cfg
-INPUT A:\MIKTEX\tex\latex\xcolor\xcolor.sty
-INPUT A:\MIKTEX\tex\latex\xcolor\xcolor.sty
-INPUT A:\MIKTEX\tex\latex\graphics-cfg\color.cfg
-INPUT A:\MIKTEX\tex\latex\graphics-cfg\color.cfg
-INPUT A:\MIKTEX\tex\latex\graphics-cfg\color.cfg
-INPUT A:\MIKTEX\tex\latex\graphics\mathcolor.ltx
-INPUT A:\MIKTEX\tex\latex\graphics\mathcolor.ltx
-INPUT A:\MIKTEX\tex\latex\graphics\mathcolor.ltx
-INPUT A:\MIKTEX\tex\latex\graphics\dvipsnam.def
-INPUT A:\MIKTEX\tex\latex\graphics\dvipsnam.def
-INPUT A:\MIKTEX\tex\latex\graphics\dvipsnam.def
-INPUT A:\MIKTEX\tex\latex\newtx\newtxtext.sty
-INPUT A:\MIKTEX\tex\latex\newtx\newtxtext.sty
-INPUT A:\MIKTEX\tex\latex\base\textcomp.sty
-INPUT A:\MIKTEX\tex\latex\base\textcomp.sty
-INPUT A:\MIKTEX\tex\latex\carlisle\scalefnt.sty
-INPUT A:\MIKTEX\tex\latex\carlisle\scalefnt.sty
-INPUT A:\MIKTEX\tex\latex\mweights\mweights.sty
-INPUT A:\MIKTEX\tex\generic\binhex\binhex.tex
-INPUT A:\MIKTEX\tex\generic\binhex\binhex.tex
-INPUT A:\MIKTEX\tex\generic\binhex\binhex.tex
-INPUT A:\MIKTEX\tex\generic\binhex\binhex.tex
-INPUT A:\MIKTEX\tex\generic\binhex\binhex.tex
-INPUT A:\MIKTEX\tex\latex\fontaxes\fontaxes.sty
-INPUT A:\MIKTEX\tex\latex\fontaxes\fontaxes.sty
-INPUT A:\MIKTEX\tex\latex\figureversions\figureversions.sty
-INPUT A:\MIKTEX\tex\latex\figureversions\figureversions.sty
-INPUT A:\MIKTEX\tex\latex\bookmark\bookmark.sty
-INPUT A:\MIKTEX\tex\latex\bookmark\bookmark.sty
-INPUT A:\MIKTEX\tex\latex\hyperref\hyperref.sty
-INPUT A:\MIKTEX\tex\latex\hyperref\hyperref.sty
-INPUT A:\MIKTEX\tex\generic\kvdefinekeys\kvdefinekeys.sty
-INPUT A:\MIKTEX\tex\generic\kvdefinekeys\kvdefinekeys.sty
-INPUT A:\MIKTEX\tex\generic\pdfescape\pdfescape.sty
-INPUT A:\MIKTEX\tex\generic\pdfescape\pdfescape.sty
-INPUT A:\MIKTEX\tex\latex\hycolor\hycolor.sty
-INPUT A:\MIKTEX\tex\latex\hycolor\hycolor.sty
-INPUT A:\MIKTEX\tex\generic\stringenc\stringenc.sty
-INPUT A:\MIKTEX\tex\generic\stringenc\stringenc.sty
-INPUT A:\MIKTEX\tex\latex\hyperref\pd1enc.def
-INPUT A:\MIKTEX\tex\latex\hyperref\pd1enc.def
-INPUT A:\MIKTEX\tex\latex\hyperref\pd1enc.def
-INPUT A:\MIKTEX\tex\generic\intcalc\intcalc.sty
-INPUT A:\MIKTEX\tex\generic\intcalc\intcalc.sty
-INPUT A:\MIKTEX\tex\latex\hyperref\puenc.def
-INPUT A:\MIKTEX\tex\latex\hyperref\puenc.def
-INPUT A:\MIKTEX\tex\latex\hyperref\puenc.def
-INPUT A:\MIKTEX\tex\generic\bitset\bitset.sty
-INPUT A:\MIKTEX\tex\generic\bitset\bitset.sty
-INPUT A:\MIKTEX\tex\generic\bigintcalc\bigintcalc.sty
-INPUT A:\MIKTEX\tex\generic\bigintcalc\bigintcalc.sty
-INPUT A:\MIKTEX\tex\latex\hyperref\hpdftex.def
-INPUT A:\MIKTEX\tex\latex\hyperref\hpdftex.def
-INPUT A:\MIKTEX\tex\latex\hyperref\hpdftex.def
-INPUT A:\MIKTEX\tex\latex\rerunfilecheck\rerunfilecheck.sty
-INPUT A:\MIKTEX\tex\latex\rerunfilecheck\rerunfilecheck.sty
-INPUT A:\MIKTEX\tex\generic\uniquecounter\uniquecounter.sty
-INPUT A:\MIKTEX\tex\generic\uniquecounter\uniquecounter.sty
-INPUT A:\MIKTEX\tex\latex\memoir\memhfixc.sty
-INPUT A:\MIKTEX\tex\latex\memoir\memhfixc.sty
-INPUT A:\MIKTEX\tex\latex\bookmark\bkm-pdftex.def
-INPUT A:\MIKTEX\tex\latex\bookmark\bkm-pdftex.def
-INPUT A:\MIKTEX\tex\latex\bookmark\bkm-pdftex.def
-INPUT A:\MIKTEX\tex\latex\xurl\xurl.sty
-INPUT A:\MIKTEX\tex\latex\xurl\xurl.sty
-INPUT A:\MIKTEX\tex\latex\kpfonts\t1jkp.fd
-INPUT A:\MIKTEX\tex\latex\kpfonts\t1jkp.fd
-INPUT A:\MIKTEX\tex\latex\kpfonts\t1jkp.fd
-INPUT A:\MIKTEX\fonts\tfm\public\kpfonts\jkpmn8t.tfm
-INPUT A:\MIKTEX\tex\latex\geometry\geometry.sty
-INPUT A:\MIKTEX\tex\latex\geometry\geometry.sty
-INPUT A:\MIKTEX\tex\generic\iftex\ifvtex.sty
-INPUT A:\MIKTEX\tex\generic\iftex\ifvtex.sty
-INPUT A:\MIKTEX\tex\latex\geometry\geometry.cfg
-INPUT A:\MIKTEX\tex\latex\geometry\geometry.cfg
-INPUT A:\MIKTEX\tex\latex\geometry\geometry.cfg
-INPUT A:\MIKTEX\tex\latex\graphics\color.sty
-INPUT A:\MIKTEX\tex\latex\newtx\t1ntxtlf.fd
-INPUT A:\MIKTEX\tex\latex\newtx\t1ntxtlf.fd
-INPUT A:\MIKTEX\tex\latex\newtx\t1ntxtlf.fd
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\titlepage.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\titlepage.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\titlepage.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\chap1.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\chap1.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\chap1.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\bibliography.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\bibliography.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\bibliography.aux
-OUTPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.aux
-INPUT A:\MIKTEX\tex\latex\biblatex-apa\spanish-apa.lbx
-INPUT A:\MIKTEX\tex\latex\biblatex-apa\spanish-apa.lbx
-INPUT A:\MIKTEX\tex\latex\biblatex-apa\spanish-apa.lbx
-INPUT A:\MIKTEX\tex\latex\biblatex\lbx\spanish.lbx
-INPUT A:\MIKTEX\tex\latex\biblatex\lbx\spanish.lbx
-INPUT A:\MIKTEX\tex\latex\biblatex\lbx\spanish.lbx
-INPUT A:\MIKTEX\tex\latex\biblatex\lbx\spanish.lbx
-INPUT A:\MIKTEX\tex\latex\biblatex\lbx\spanish.lbx
-INPUT A:\MIKTEX\tex\latex\biblatex\lbx\spanish.lbx
-OUTPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.bcf
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.bbl
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.bbl
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.bbl
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.bbl
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.bbl
-INPUT A:\MIKTEX\tex\latex\microtype\mt-ptm.cfg
-INPUT A:\MIKTEX\tex\latex\microtype\mt-ptm.cfg
-INPUT A:\MIKTEX\tex\latex\microtype\mt-ptm.cfg
-INPUT A:\MIKTEX\tex\context\base\mkii\supp-pdf.mkii
-INPUT A:\MIKTEX\tex\context\base\mkii\supp-pdf.mkii
-INPUT A:\MIKTEX\tex\context\base\mkii\supp-pdf.mkii
-INPUT A:\MIKTEX\tex\latex\epstopdf-pkg\epstopdf-base.sty
-INPUT A:\MIKTEX\tex\latex\epstopdf-pkg\epstopdf-base.sty
-INPUT A:\MIKTEX\tex\latex\00miktex\epstopdf-sys.cfg
-INPUT A:\MIKTEX\tex\latex\00miktex\epstopdf-sys.cfg
-INPUT A:\MIKTEX\tex\latex\00miktex\epstopdf-sys.cfg
-INPUT A:\MIKTEX\tex\latex\translations\dicts\translations-basic-dictionary-spanish.trsl
-INPUT A:\MIKTEX\tex\latex\translations\dicts\translations-basic-dictionary-spanish.trsl
-INPUT A:\MIKTEX\tex\latex\translations\dicts\translations-basic-dictionary-spanish.trsl
-OUTPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.pdf
+INPUT A:\MiKTeX\tex\latex\base\fontenc.sty
+INPUT A:\MiKTeX\tex\latex\base\fontenc.sty
+INPUT A:\MiKTeX\fonts\tfm\jknappen\ec\ecrm1200.tfm
+INPUT A:\MiKTeX\tex\latex\biblatex\biblatex.sty
+INPUT A:\MiKTeX\tex\latex\biblatex\biblatex.sty
+INPUT A:\MiKTeX\tex\generic\pdftexcmds\pdftexcmds.sty
+INPUT A:\MiKTeX\tex\generic\pdftexcmds\pdftexcmds.sty
+INPUT A:\MiKTeX\tex\latex\logreq\logreq.sty
+INPUT A:\MiKTeX\tex\latex\logreq\logreq.sty
+INPUT A:\MiKTeX\tex\latex\logreq\logreq.def
+INPUT A:\MiKTeX\tex\latex\logreq\logreq.def
+INPUT A:\MiKTeX\tex\latex\logreq\logreq.def
+INPUT A:\MiKTeX\tex\latex\base\ifthen.sty
+INPUT A:\MiKTeX\tex\latex\base\ifthen.sty
+INPUT A:\MiKTeX\tex\latex\url\url.sty
+INPUT A:\MiKTeX\tex\latex\url\url.sty
+INPUT A:\MiKTeX\tex\latex\biblatex\blx-dm.def
+INPUT A:\MiKTeX\tex\latex\biblatex\blx-dm.def
+INPUT A:\MiKTeX\tex\latex\biblatex\blx-dm.def
+INPUT A:\MiKTeX\tex\latex\biblatex\blx-compat.def
+INPUT A:\MiKTeX\tex\latex\biblatex\blx-compat.def
+INPUT A:\MiKTeX\tex\latex\biblatex\blx-compat.def
+INPUT A:\MiKTeX\tex\latex\biblatex\biblatex.def
+INPUT A:\MiKTeX\tex\latex\biblatex\biblatex.def
+INPUT A:\MiKTeX\tex\latex\biblatex\biblatex.def
+INPUT A:\MiKTeX\tex\latex\biblatex\bbx\numeric-comp.bbx
+INPUT A:\MiKTeX\tex\latex\biblatex\bbx\numeric-comp.bbx
+INPUT A:\MiKTeX\tex\latex\biblatex\bbx\numeric-comp.bbx
+INPUT A:\MiKTeX\tex\latex\biblatex\bbx\numeric.bbx
+INPUT A:\MiKTeX\tex\latex\biblatex\bbx\numeric.bbx
+INPUT A:\MiKTeX\tex\latex\biblatex\bbx\numeric.bbx
+INPUT A:\MiKTeX\tex\latex\biblatex\bbx\standard.bbx
+INPUT A:\MiKTeX\tex\latex\biblatex\bbx\standard.bbx
+INPUT A:\MiKTeX\tex\latex\biblatex\bbx\standard.bbx
+INPUT A:\MiKTeX\tex\latex\biblatex\cbx\numeric-comp.cbx
+INPUT A:\MiKTeX\tex\latex\biblatex\cbx\numeric-comp.cbx
+INPUT A:\MiKTeX\tex\latex\biblatex\cbx\numeric-comp.cbx
+INPUT A:\MiKTeX\tex\latex\biblatex\biblatex.cfg
+INPUT A:\MiKTeX\tex\latex\biblatex\biblatex.cfg
+INPUT A:\MiKTeX\tex\latex\biblatex\biblatex.cfg
+INPUT A:\MiKTeX\tex\latex\biblatex\blx-case-expl3.sty
+INPUT A:\MiKTeX\tex\latex\biblatex\blx-case-expl3.sty
+INPUT A:\MiKTeX\tex\generic\babel\babel.sty
+INPUT A:\MiKTeX\tex\generic\babel\babel.sty
+INPUT A:\MiKTeX\tex\generic\babel\txtbabel.def
+INPUT A:\MiKTeX\tex\latex\arabi\bblopts.cfg
+INPUT A:\MiKTeX\tex\latex\arabi\bblopts.cfg
+INPUT A:\MiKTeX\tex\latex\arabi\bblopts.cfg
+INPUT A:\MiKTeX\tex\latex\babel-spanish\spanish.ldf
+INPUT A:\MiKTeX\tex\latex\babel-spanish\spanish.ldf
+INPUT A:\MiKTeX\tex\latex\babel-spanish\spanish.ldf
+INPUT A:\MiKTeX\tex\generic\babel\locale\es\babel-spanish.tex
+INPUT A:\MiKTeX\tex\generic\babel\locale\es\babel-spanish.tex
+INPUT A:\MiKTeX\tex\generic\babel\locale\es\babel-spanish.tex
+INPUT A:\MiKTeX\tex\generic\babel\locale\es\babel-es.ini
+INPUT A:\MiKTeX\tex\latex\csquotes\csquotes.sty
+INPUT A:\MiKTeX\tex\latex\csquotes\csquotes.sty
+INPUT A:\MiKTeX\tex\latex\csquotes\csquotes.def
+INPUT A:\MiKTeX\tex\latex\csquotes\csquotes.def
+INPUT A:\MiKTeX\tex\latex\csquotes\csquotes.def
+INPUT A:\MiKTeX\tex\latex\csquotes\csquotes.cfg
+INPUT A:\MiKTeX\tex\latex\csquotes\csquotes.cfg
+INPUT A:\MiKTeX\tex\latex\csquotes\csquotes.cfg
+INPUT A:\MiKTeX\tex\latex\kpfonts\kpfonts.sty
+INPUT A:\MiKTeX\tex\latex\kpfonts\kpfonts.sty
+INPUT A:\MiKTeX\tex\latex\amsmath\amsmath.sty
+INPUT A:\MiKTeX\tex\latex\amsmath\amsmath.sty
+INPUT A:\MiKTeX\tex\latex\amsmath\amsopn.sty
+INPUT A:\MiKTeX\tex\latex\amsmath\amstext.sty
+INPUT A:\MiKTeX\tex\latex\amsmath\amstext.sty
+INPUT A:\MiKTeX\tex\latex\amsmath\amsgen.sty
+INPUT A:\MiKTeX\tex\latex\amsmath\amsgen.sty
+INPUT A:\MiKTeX\tex\latex\amsmath\amsbsy.sty
+INPUT A:\MiKTeX\tex\latex\amsmath\amsbsy.sty
+INPUT A:\MiKTeX\tex\latex\amsmath\amsopn.sty
+INPUT A:\MiKTeX\tex\latex\microtype\microtype.sty
+INPUT A:\MiKTeX\tex\latex\microtype\microtype.sty
+INPUT A:\MiKTeX\tex\latex\microtype\microtype-pdftex.def
+INPUT A:\MiKTeX\tex\latex\microtype\microtype-pdftex.def
+INPUT A:\MiKTeX\tex\latex\microtype\microtype-pdftex.def
+INPUT A:\MiKTeX\tex\latex\microtype\microtype.cfg
+INPUT A:\MiKTeX\tex\latex\microtype\microtype.cfg
+INPUT A:\MiKTeX\tex\latex\microtype\microtype.cfg
+INPUT A:\MiKTeX\tex\latex\textcase\textcase.sty
+INPUT A:\MiKTeX\tex\latex\textcase\textcase.sty
+INPUT A:\MiKTeX\tex\latex\enumitem\enumitem.sty
+INPUT A:\MiKTeX\tex\latex\enumitem\enumitem.sty
+INPUT A:\MiKTeX\tex\latex\tools\xspace.sty
+INPUT A:\MiKTeX\tex\latex\tools\xspace.sty
+INPUT A:\MiKTeX\tex\latex\graphics\graphicx.sty
+INPUT A:\MiKTeX\tex\latex\graphics\graphicx.sty
+INPUT A:\MiKTeX\tex\latex\graphics\graphics.sty
+INPUT A:\MiKTeX\tex\latex\graphics\graphics.sty
+INPUT A:\MiKTeX\tex\latex\graphics\trig.sty
+INPUT A:\MiKTeX\tex\latex\graphics\trig.sty
+INPUT A:\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
+INPUT A:\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
+INPUT A:\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
+INPUT A:\MiKTeX\tex\latex\graphics-def\pdftex.def
+INPUT A:\MiKTeX\tex\latex\graphics-def\pdftex.def
+INPUT A:\MiKTeX\tex\latex\graphics-def\pdftex.def
+INPUT A:\MiKTeX\tex\latex\amscls\amsthm.sty
+INPUT A:\MiKTeX\tex\latex\amscls\amsthm.sty
+INPUT A:\MiKTeX\tex\latex\psnfss\pifont.sty
+INPUT A:\MiKTeX\tex\latex\psnfss\pifont.sty
+INPUT A:\MiKTeX\tex\latex\psnfss\upzd.fd
+INPUT A:\MiKTeX\tex\latex\psnfss\upzd.fd
+INPUT A:\MiKTeX\tex\latex\psnfss\upzd.fd
+INPUT A:\MiKTeX\fonts\tfm\adobe\zapfding\pzdr.tfm
+INPUT A:\MiKTeX\tex\latex\psnfss\upsy.fd
+INPUT A:\MiKTeX\tex\latex\psnfss\upsy.fd
+INPUT A:\MiKTeX\tex\latex\psnfss\upsy.fd
+INPUT A:\MiKTeX\fonts\tfm\adobe\symbol\psyr.tfm
+INPUT A:\MiKTeX\tex\latex\tools\varioref.sty
+INPUT A:\MiKTeX\tex\latex\tools\varioref.sty
+INPUT A:\MiKTeX\tex\latex\lettrine\lettrine.sty
+INPUT A:\MiKTeX\tex\latex\lettrine\lettrine.sty
+INPUT A:\MiKTeX\tex\latex\l3packages\xfp\xfp.sty
+INPUT A:\MiKTeX\tex\latex\l3packages\xfp\xfp.sty
+INPUT A:\MiKTeX\tex\latex\lettrine\lettrine.cfg
+INPUT A:\MiKTeX\tex\latex\lettrine\lettrine.cfg
+INPUT A:\MiKTeX\tex\latex\lettrine\lettrine.cfg
+INPUT A:\MiKTeX\tex\latex\lipsum\lipsum.sty
+INPUT A:\MiKTeX\tex\latex\lipsum\lipsum.sty
+INPUT A:\MiKTeX\tex\latex\l3packages\l3keys2e\l3keys2e.sty
+INPUT A:\MiKTeX\tex\latex\l3packages\l3keys2e\l3keys2e.sty
+INPUT A:\MiKTeX\tex\latex\lipsum\lipsum.ltd.tex
+INPUT A:\MiKTeX\tex\latex\lipsum\lipsum.ltd.tex
+INPUT A:\MiKTeX\tex\latex\relsize\relsize.sty
+INPUT A:\MiKTeX\tex\latex\relsize\relsize.sty
+INPUT A:\MiKTeX\tex\latex\svn-multi\svn-multi.sty
+INPUT A:\MiKTeX\tex\latex\svn-multi\svn-multi.sty
+INPUT A:\MiKTeX\tex\latex\siunitx\siunitx.sty
+INPUT A:\MiKTeX\tex\latex\siunitx\siunitx.sty
+INPUT A:\MiKTeX\tex\latex\translations\translations.sty
+INPUT A:\MiKTeX\tex\latex\translations\translations.sty
+INPUT A:\MiKTeX\tex\latex\footmisc\footmisc.sty
+INPUT A:\MiKTeX\tex\latex\footmisc\footmisc.sty
+INPUT A:\MiKTeX\tex\latex\xstring\xstring.sty
+INPUT A:\MiKTeX\tex\latex\xstring\xstring.sty
+INPUT A:\MiKTeX\tex\generic\xstring\xstring.tex
+INPUT A:\MiKTeX\tex\latex\multirow\multirow.sty
+INPUT A:\MiKTeX\tex\latex\multirow\multirow.sty
+INPUT A:\MiKTeX\tex\latex\datetime\datetime.sty
+INPUT A:\MiKTeX\tex\latex\datetime\datetime.sty
+INPUT A:\MiKTeX\tex\latex\fmtcount\fmtcount.sty
+INPUT A:\MiKTeX\tex\latex\fmtcount\fmtcount.sty
+INPUT A:\MiKTeX\tex\latex\xkeyval\xkeyval.sty
+INPUT A:\MiKTeX\tex\latex\xkeyval\xkeyval.sty
+INPUT A:\MiKTeX\tex\generic\xkeyval\xkeyval.tex
+INPUT A:\MiKTeX\tex\generic\xkeyval\xkvutils.tex
+INPUT A:\MiKTeX\tex\latex\fmtcount\fcprefix.sty
+INPUT A:\MiKTeX\tex\latex\fmtcount\fcprefix.sty
+INPUT A:\MiKTeX\tex\latex\fmtcount\fcnumparser.sty
+INPUT A:\MiKTeX\tex\latex\fmtcount\fcnumparser.sty
+INPUT A:\MiKTeX\tex\latex\fmtcount\fc-spanish.def
+INPUT A:\MiKTeX\tex\latex\fmtcount\fc-spanish.def
+INPUT A:\MiKTeX\tex\latex\fmtcount\fc-spanish.def
+INPUT A:\MiKTeX\tex\latex\datetime\datetime-defaults.sty
+INPUT A:\MiKTeX\tex\latex\datetime\datetime-defaults.sty
+INPUT A:\MiKTeX\tex\latex\datetime\dt-spanish.def
+INPUT A:\MiKTeX\tex\latex\datetime\dt-spanish.def
+INPUT A:\MiKTeX\tex\latex\datetime\dt-spanish.def
+INPUT A:\MiKTeX\tex\latex\ragged2e\ragged2e.sty
+INPUT A:\MiKTeX\tex\latex\ragged2e\ragged2e.sty
+INPUT A:\MiKTeX\tex\latex\units\nicefrac.sty
+INPUT A:\MiKTeX\tex\latex\units\nicefrac.sty
+INPUT A:\MiKTeX\tex\latex\listings\listings.sty
+INPUT A:\MiKTeX\tex\latex\listings\listings.sty
+INPUT A:\MiKTeX\tex\latex\listings\lstpatch.sty
+INPUT A:\MiKTeX\tex\latex\listings\lstpatch.sty
+INPUT A:\MiKTeX\tex\latex\listings\lstpatch.sty
+INPUT A:\MiKTeX\tex\latex\listings\lstmisc.sty
+INPUT A:\MiKTeX\tex\latex\listings\lstmisc.sty
+INPUT A:\MiKTeX\tex\latex\listings\lstmisc.sty
+INPUT A:\MiKTeX\tex\latex\listings\listings.cfg
+INPUT A:\MiKTeX\tex\latex\listings\listings.cfg
+INPUT A:\MiKTeX\tex\latex\listings\listings.cfg
+INPUT A:\MiKTeX\tex\latex\xcolor\xcolor.sty
+INPUT A:\MiKTeX\tex\latex\xcolor\xcolor.sty
+INPUT A:\MiKTeX\tex\latex\graphics-cfg\color.cfg
+INPUT A:\MiKTeX\tex\latex\graphics-cfg\color.cfg
+INPUT A:\MiKTeX\tex\latex\graphics-cfg\color.cfg
+INPUT A:\MiKTeX\tex\latex\graphics\mathcolor.ltx
+INPUT A:\MiKTeX\tex\latex\graphics\mathcolor.ltx
+INPUT A:\MiKTeX\tex\latex\graphics\mathcolor.ltx
+INPUT A:\MiKTeX\tex\latex\hyperref\hyperref.sty
+INPUT A:\MiKTeX\tex\latex\hyperref\hyperref.sty
+INPUT A:\MiKTeX\tex\generic\kvdefinekeys\kvdefinekeys.sty
+INPUT A:\MiKTeX\tex\generic\kvdefinekeys\kvdefinekeys.sty
+INPUT A:\MiKTeX\tex\generic\pdfescape\pdfescape.sty
+INPUT A:\MiKTeX\tex\generic\pdfescape\pdfescape.sty
+INPUT A:\MiKTeX\tex\latex\hycolor\hycolor.sty
+INPUT A:\MiKTeX\tex\latex\hycolor\hycolor.sty
+INPUT A:\MiKTeX\tex\generic\stringenc\stringenc.sty
+INPUT A:\MiKTeX\tex\generic\stringenc\stringenc.sty
+INPUT A:\MiKTeX\tex\latex\hyperref\pd1enc.def
+INPUT A:\MiKTeX\tex\latex\hyperref\pd1enc.def
+INPUT A:\MiKTeX\tex\latex\hyperref\pd1enc.def
+INPUT A:\MiKTeX\tex\generic\intcalc\intcalc.sty
+INPUT A:\MiKTeX\tex\generic\intcalc\intcalc.sty
+INPUT A:\MiKTeX\tex\latex\hyperref\puenc.def
+INPUT A:\MiKTeX\tex\latex\hyperref\puenc.def
+INPUT A:\MiKTeX\tex\latex\hyperref\puenc.def
+INPUT A:\MiKTeX\tex\generic\bitset\bitset.sty
+INPUT A:\MiKTeX\tex\generic\bitset\bitset.sty
+INPUT A:\MiKTeX\tex\generic\bigintcalc\bigintcalc.sty
+INPUT A:\MiKTeX\tex\generic\bigintcalc\bigintcalc.sty
+INPUT A:\MiKTeX\tex\latex\hyperref\hpdftex.def
+INPUT A:\MiKTeX\tex\latex\hyperref\hpdftex.def
+INPUT A:\MiKTeX\tex\latex\hyperref\hpdftex.def
+INPUT A:\MiKTeX\tex\latex\rerunfilecheck\rerunfilecheck.sty
+INPUT A:\MiKTeX\tex\latex\rerunfilecheck\rerunfilecheck.sty
+INPUT A:\MiKTeX\tex\generic\uniquecounter\uniquecounter.sty
+INPUT A:\MiKTeX\tex\generic\uniquecounter\uniquecounter.sty
+INPUT A:\MiKTeX\tex\latex\memoir\memhfixc.sty
+INPUT A:\MiKTeX\tex\latex\memoir\memhfixc.sty
+INPUT A:\MiKTeX\tex\latex\geometry\geometry.sty
+INPUT A:\MiKTeX\tex\latex\geometry\geometry.sty
+INPUT A:\MiKTeX\tex\generic\iftex\ifvtex.sty
+INPUT A:\MiKTeX\tex\generic\iftex\ifvtex.sty
+INPUT A:\MiKTeX\tex\latex\geometry\geometry.cfg
+INPUT A:\MiKTeX\tex\latex\geometry\geometry.cfg
+INPUT A:\MiKTeX\tex\latex\geometry\geometry.cfg
+INPUT A:\MiKTeX\tex\latex\newtx\newtxtext.sty
+INPUT A:\MiKTeX\tex\latex\newtx\newtxtext.sty
+INPUT A:\MiKTeX\tex\latex\base\textcomp.sty
+INPUT A:\MiKTeX\tex\latex\base\textcomp.sty
+INPUT A:\MiKTeX\tex\latex\carlisle\scalefnt.sty
+INPUT A:\MiKTeX\tex\latex\carlisle\scalefnt.sty
+INPUT A:\MiKTeX\tex\latex\mweights\mweights.sty
+INPUT A:\MiKTeX\tex\generic\binhex\binhex.tex
+INPUT A:\MiKTeX\tex\generic\binhex\binhex.tex
+INPUT A:\MiKTeX\tex\generic\binhex\binhex.tex
+INPUT A:\MiKTeX\tex\generic\binhex\binhex.tex
+INPUT A:\MiKTeX\tex\generic\binhex\binhex.tex
+INPUT A:\MiKTeX\tex\latex\fontaxes\fontaxes.sty
+INPUT A:\MiKTeX\tex\latex\fontaxes\fontaxes.sty
+INPUT A:\MiKTeX\tex\latex\figureversions\figureversions.sty
+INPUT A:\MiKTeX\tex\latex\figureversions\figureversions.sty
+INPUT A:\MiKTeX\tex\latex\xurl\xurl.sty
+INPUT A:\MiKTeX\tex\latex\xurl\xurl.sty
+INPUT A:\MiKTeX\tex\latex\newtx\t1minntx.fd
+INPUT A:\MiKTeX\tex\latex\newtx\t1minntx.fd
+INPUT A:\MiKTeX\tex\latex\newtx\t1minntx.fd
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
 INPUT .\titlepage.tex
 INPUT .\titlepage.tex
-OUTPUT a:\TEXts\Prácticas\Civil I\New folder\build\titlepage.aux
+INPUT .\chap1.tex
+INPUT .\chap1.tex
+INPUT .\bibliography.tex
+INPUT .\bibliography.tex
+INPUT A:\MiKTeX\tex\latex\tools\.tex
+INPUT A:\MiKTeX\tex\latex\graphics\color.sty
+INPUT A:\MiKTeX\tex\latex\newtx\t1ntxtlf.fd
+INPUT A:\MiKTeX\tex\latex\newtx\t1ntxtlf.fd
+INPUT A:\MiKTeX\tex\latex\newtx\t1ntxtlf.fd
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\titlepage.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\titlepage.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\titlepage.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\chap1.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\chap1.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\chap1.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\bibliography.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\bibliography.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\bibliography.aux
+OUTPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.aux
+INPUT A:\MiKTeX\tex\latex\kpfonts\omljkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\omljkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\omljkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\omsjkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\omsjkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\omsjkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\omxjkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\omxjkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\omxjkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpexa.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpexa.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpexa.fd
+INPUT A:\MiKTeX\tex\latex\biblatex\lbx\spanish.lbx
+INPUT A:\MiKTeX\tex\latex\biblatex\lbx\spanish.lbx
+INPUT A:\MiKTeX\tex\latex\biblatex\lbx\spanish.lbx
+OUTPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.bcf
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.bbl
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.bbl
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.bbl
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.bbl
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.bbl
+INPUT A:\MiKTeX\tex\latex\microtype\mt-ptm.cfg
+INPUT A:\MiKTeX\tex\latex\microtype\mt-ptm.cfg
+INPUT A:\MiKTeX\tex\latex\microtype\mt-ptm.cfg
+INPUT A:\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
+INPUT A:\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
+INPUT A:\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
+INPUT A:\MiKTeX\tex\latex\epstopdf-pkg\epstopdf-base.sty
+INPUT A:\MiKTeX\tex\latex\epstopdf-pkg\epstopdf-base.sty
+INPUT A:\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
+INPUT A:\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
+INPUT A:\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
+INPUT A:\MiKTeX\tex\latex\translations\dicts\translations-basic-dictionary-spanish.trsl
+INPUT A:\MiKTeX\tex\latex\translations\dicts\translations-basic-dictionary-spanish.trsl
+INPUT A:\MiKTeX\tex\latex\translations\dicts\translations-basic-dictionary-spanish.trsl
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.out
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.out
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.out
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.out
+OUTPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.pdf
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.out
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.out
+OUTPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.out
+INPUT .\titlepage.tex
+INPUT .\titlepage.tex
+OUTPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\titlepage.aux
 INPUT .\titlepage.tex
 INPUT .\titlepage.tex
 INPUT titlepage.tex
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmr17.tfm
-INPUT A:\MIKTEX\tex\latex\microtype\mt-cmr.cfg
-INPUT A:\MIKTEX\tex\latex\microtype\mt-cmr.cfg
-INPUT A:\MIKTEX\tex\latex\microtype\mt-cmr.cfg
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmmi12.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmmi12.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmsy10.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmsy10.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmex10.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmex10.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
+INPUT A:\MiKTeX\tex\latex\kpfonts\ot1jkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ot1jkp.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ot1jkp.fd
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmn7t.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmn7t.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmn7t.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmi.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmi.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmi.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsy.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsy.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsy.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpex.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpex.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpex.tfm
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpmia.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpmia.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpmia.fd
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmia.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmia.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmia.tfm
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpsya.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpsya.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpsya.fd
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsya.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsya.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsya.tfm
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpsyb.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpsyb.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpsyb.fd
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsyb.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsyb.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsyb.tfm
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpsyc.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpsyc.fd
+INPUT A:\MiKTeX\tex\latex\kpfonts\ujkpsyc.fd
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsyc.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsyc.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsyc.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpexa.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpexa.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpexa.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
 INPUT .\imagenes\Facultad Derecho_Gipuzkoa_bilingue_positivo_alta.jpg
 INPUT .\imagenes\Facultad Derecho_Gipuzkoa_bilingue_positivo_alta.jpg
 INPUT .\imagenes\Facultad Derecho_Gipuzkoa_bilingue_positivo_alta.jpg
@@ -383,51 +428,62 @@ INPUT .\imagenes\Facultad Derecho_Gipuzkoa_bilingue_positivo_alta.jpg
 INPUT .\imagenes\Facultad Derecho_Gipuzkoa_bilingue_positivo_alta.jpg
 INPUT .\imagenes\Facultad Derecho_Gipuzkoa_bilingue_positivo_alta.jpg
 INPUT C:\Users\Iker\AppData\Local\MiKTeX\fonts\map\pdftex\pdftex.map
-INPUT A:\MIKTEX\fonts\enc\dvips\newtx\ntx-ec-tlf-pc.enc
-INPUT A:\MIKTEX\fonts\enc\dvips\newtx\ntx-ec-tlf.enc
+INPUT A:\MiKTeX\fonts\enc\dvips\newtx\ntx-ec-tlf-pc.enc
+INPUT A:\MiKTeX\fonts\enc\dvips\newtx\ntx-ec-tlf.enc
 INPUT .\chap1.tex
 INPUT .\chap1.tex
-OUTPUT a:\TEXts\Prácticas\Civil I\New folder\build\chap1.aux
+OUTPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\chap1.aux
 INPUT .\chap1.tex
 INPUT .\chap1.tex
 INPUT chap1.tex
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmr8.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmr6.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmmi8.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmmi6.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmsy8.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\cm\cmsy6.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\amsfonts\cmextra\cmex8.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
-INPUT A:\MIKTEX\fonts\tfm\public\newtx\ntx-Italic-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Italic-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmn7t.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmi.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsy.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpex.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpmia.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsya.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsyb.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpsyc.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\kpfonts\jkpexa.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Italic-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Bold-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
+INPUT A:\MiKTeX\fonts\tfm\adobe\zapfding\pzdr.tfm
 INPUT .\bibliography.tex
 INPUT .\bibliography.tex
-OUTPUT a:\TEXts\Prácticas\Civil I\New folder\build\bibliography.aux
+OUTPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\bibliography.aux
 INPUT .\bibliography.tex
 INPUT .\bibliography.tex
 INPUT bibliography.tex
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\titlepage.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\titlepage.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\titlepage.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\chap1.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\chap1.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\chap1.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\bibliography.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\bibliography.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\bibliography.aux
-INPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.run.xml
-OUTPUT a:\TEXts\Prácticas\Civil I\New folder\build\report.run.xml
-INPUT A:\MIKTEX\fonts\type1\public\newtx\ztmr.pfb
-INPUT A:\MIKTEX\fonts\type1\public\newtx\ztmr.pfb
-INPUT A:\MIKTEX\fonts\type1\public\newtx\ztmri.pfb
-INPUT A:\MIKTEX\fonts\type1\public\newtx\ztmri.pfb
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\titlepage.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\titlepage.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\titlepage.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\chap1.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\chap1.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\chap1.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\bibliography.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\bibliography.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\bibliography.aux
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.out
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.out
+INPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.run.xml
+OUTPUT a:\TEXts\Prácticas\Civil I\Ayuda\build\report.run.xml
+INPUT A:\MiKTeX\fonts\type1\public\kpfonts\jkpsya.pfb
+INPUT A:\MiKTeX\fonts\type1\public\kpfonts\jkpsya.pfb
+INPUT A:\MiKTeX\fonts\type1\urw\zapfding\uzdr.pfb
+INPUT A:\MiKTeX\fonts\type1\urw\zapfding\uzdr.pfb
+INPUT A:\MiKTeX\fonts\type1\public\newtx\ztmb.pfb
+INPUT A:\MiKTeX\fonts\type1\public\newtx\ztmb.pfb
+INPUT A:\MiKTeX\fonts\type1\public\newtx\ztmr.pfb
+INPUT A:\MiKTeX\fonts\type1\public\newtx\ztmr.pfb
+INPUT A:\MiKTeX\fonts\type1\public\newtx\ztmri.pfb
+INPUT A:\MiKTeX\fonts\type1\public\newtx\ztmri.pfb
